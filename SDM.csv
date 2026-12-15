@@ -1,0 +1,1001 @@
+id,Gender,Customer Type,Age,Type of Travel,Class,Flight Distance,Inflight wifi service,Departure/Arrival time convenient,Ease of Online booking,Gate location,Food and drink,Online boarding,Seat comfort,Inflight entertainment,On-board service,Leg room service,Baggage handling,Checkin service,Inflight service,Cleanliness,Departure Delay in Minutes,Arrival Delay in Minutes,satisfaction
+118763,Male,Loyal Customer,60,Personal Travel,Eco,304,2,4,2,5,1,2,1,1,4,4,4,5,4,1,0,0,neutral or dissatisfied
+35160,Female,disloyal Customer,18,Business travel,Eco,1076,2,2,2,1,5,2,5,5,2,5,1,4,3,5,0,0,neutral or dissatisfied
+111803,Female,Loyal Customer,73,Business travel,Business,349,2,2,3,3,2,3,4,2,2,3,2,4,2,2,5,0,neutral or dissatisfied
+121013,Male,Loyal Customer,30,Personal Travel,Eco,861,1,4,1,2,4,1,1,4,5,3,4,4,5,4,0,14,neutral or dissatisfied
+42851,Female,disloyal Customer,37,Business travel,Eco,328,4,2,4,3,5,4,2,5,2,5,3,1,3,5,0,3,neutral or dissatisfied
+49520,Female,disloyal Customer,20,Business travel,Eco,109,3,3,3,4,3,3,3,3,3,4,3,3,4,3,0,0,neutral or dissatisfied
+85462,Female,disloyal Customer,38,Business travel,Eco,214,3,4,3,3,4,3,4,4,3,5,4,1,4,4,0,3,neutral or dissatisfied
+54771,Male,Loyal Customer,68,Business travel,Eco Plus,965,4,3,3,3,4,4,4,4,3,3,4,3,4,4,67,61,neutral or dissatisfied
+96677,Male,Loyal Customer,59,Business travel,Eco Plus,972,1,2,2,2,1,1,1,1,1,5,4,1,3,1,2,0,neutral or dissatisfied
+59582,Female,disloyal Customer,25,Business travel,Business,956,2,0,2,2,1,2,5,1,4,4,5,4,5,1,0,0,neutral or dissatisfied
+40121,Male,Loyal Customer,47,Personal Travel,Eco,368,2,4,2,4,2,2,2,2,1,4,3,2,3,2,0,0,neutral or dissatisfied
+78214,Female,Loyal Customer,16,Personal Travel,Eco,153,3,4,3,3,5,3,5,5,3,2,5,4,5,5,33,33,neutral or dissatisfied
+92740,Male,Loyal Customer,75,Business travel,Business,898,1,5,5,5,4,4,3,1,1,1,1,3,1,2,24,1,neutral or dissatisfied
+68559,Female,Loyal Customer,36,Personal Travel,Eco,2136,2,4,2,1,5,2,5,5,5,5,4,5,4,5,1,0,neutral or dissatisfied
+70824,Female,Loyal Customer,21,Personal Travel,Eco Plus,624,1,4,1,2,3,1,3,3,4,2,2,5,5,3,10,0,neutral or dissatisfied
+19362,Male,Loyal Customer,13,Personal Travel,Eco Plus,692,3,5,3,1,1,3,1,1,5,5,4,3,5,1,72,64,neutral or dissatisfied
+13294,Female,Loyal Customer,29,Business travel,Eco Plus,771,2,5,3,3,2,2,2,1,3,2,2,2,4,2,189,184,neutral or dissatisfied
+83829,Male,disloyal Customer,33,Business travel,Business,425,1,1,1,3,1,1,5,1,5,5,4,5,5,1,0,0,neutral or dissatisfied
+37932,Male,Loyal Customer,50,Personal Travel,Eco,1068,3,5,3,3,3,3,3,3,5,5,5,3,4,3,0,0,neutral or dissatisfied
+6292,Female,Loyal Customer,10,Personal Travel,Eco,693,4,4,4,3,4,4,4,4,4,2,4,4,5,4,66,57,neutral or dissatisfied
+57709,Male,Loyal Customer,46,Personal Travel,Eco,867,2,3,2,3,5,2,5,5,1,5,2,3,3,5,0,0,neutral or dissatisfied
+73746,Male,Loyal Customer,62,Personal Travel,Eco,192,2,2,2,4,1,2,1,1,2,2,3,3,3,1,0,0,neutral or dissatisfied
+16165,Female,Loyal Customer,37,Business travel,Business,199,3,2,2,2,2,4,3,3,3,3,3,4,3,2,2,0,neutral or dissatisfied
+23775,Female,disloyal Customer,20,Business travel,Eco,438,4,0,4,3,3,4,3,3,3,3,2,1,3,3,0,0,neutral or dissatisfied
+2632,Female,Loyal Customer,46,Personal Travel,Eco Plus,280,2,0,2,2,4,4,5,3,3,2,3,5,3,5,61,62,neutral or dissatisfied
+101197,Female,Loyal Customer,17,Personal Travel,Eco,1090,1,5,1,4,4,1,4,4,2,5,2,2,2,4,31,44,neutral or dissatisfied
+67655,Male,Loyal Customer,41,Business travel,Business,1205,3,4,4,4,2,4,4,3,3,4,3,1,3,3,0,0,neutral or dissatisfied
+104544,Female,Loyal Customer,61,Personal Travel,Eco,1256,3,5,3,3,3,3,5,3,3,3,4,4,3,5,0,6,neutral or dissatisfied
+7953,Female,disloyal Customer,22,Business travel,Eco,594,2,0,2,2,4,2,4,4,3,4,5,3,4,4,0,0,neutral or dissatisfied
+129790,Male,Loyal Customer,64,Personal Travel,Eco,447,4,5,4,3,2,4,2,2,1,5,5,4,3,2,0,0,neutral or dissatisfied
+91547,Female,Loyal Customer,16,Business travel,Business,3750,3,3,3,3,3,2,3,3,1,1,4,4,4,3,92,90,neutral or dissatisfied
+29693,Male,disloyal Customer,24,Business travel,Eco,1542,2,2,2,2,2,2,2,2,4,5,3,1,4,2,0,0,neutral or dissatisfied
+70797,Male,Loyal Customer,30,Personal Travel,Eco,328,3,0,3,2,4,3,4,4,3,5,4,4,5,4,0,0,neutral or dissatisfied
+97393,Female,Loyal Customer,23,Business travel,Eco Plus,843,3,4,4,4,3,3,3,3,2,3,3,4,4,3,3,5,neutral or dissatisfied
+60893,Female,disloyal Customer,47,Business travel,Eco,420,2,1,2,3,2,2,2,2,1,4,3,3,4,2,6,4,neutral or dissatisfied
+100699,Female,Loyal Customer,20,Personal Travel,Eco,677,1,3,1,3,2,1,2,2,3,1,4,4,4,2,20,17,neutral or dissatisfied
+70962,Female,Loyal Customer,43,Business travel,Business,802,1,5,5,5,1,3,3,1,1,1,1,4,1,1,0,1,neutral or dissatisfied
+118532,Female,Loyal Customer,32,Business travel,Business,621,3,1,3,3,3,3,3,3,3,5,2,1,2,3,40,30,neutral or dissatisfied
+73118,Male,Loyal Customer,49,Personal Travel,Eco,2174,1,2,1,3,2,1,2,2,4,4,4,3,4,2,0,0,neutral or dissatisfied
+86273,Female,Loyal Customer,34,Personal Travel,Eco,356,2,4,2,4,1,2,1,1,3,4,4,3,4,1,14,34,neutral or dissatisfied
+69733,Female,Loyal Customer,10,Personal Travel,Eco,1372,4,4,4,1,3,4,2,3,4,3,3,3,5,3,0,2,neutral or dissatisfied
+129723,Female,Loyal Customer,58,Business travel,Eco,337,1,4,4,4,4,2,2,1,1,1,1,3,1,1,0,18,neutral or dissatisfied
+53914,Female,Loyal Customer,50,Personal Travel,Eco,191,1,4,1,4,3,4,4,2,2,1,2,1,2,3,10,0,neutral or dissatisfied
+3696,Female,Loyal Customer,60,Business travel,Business,2100,2,5,5,5,5,3,2,2,2,2,2,1,2,1,0,0,neutral or dissatisfied
+82125,Female,disloyal Customer,18,Business travel,Eco,2519,2,2,2,4,5,2,5,5,1,5,3,4,4,5,3,0,neutral or dissatisfied
+61109,Male,Loyal Customer,65,Personal Travel,Eco,1546,2,4,2,5,1,2,1,1,4,5,5,3,5,1,9,0,neutral or dissatisfied
+118858,Female,Loyal Customer,57,Personal Travel,Eco Plus,621,2,1,2,2,2,2,2,1,1,2,1,1,1,3,0,7,neutral or dissatisfied
+9712,Male,Loyal Customer,44,Personal Travel,Eco,199,4,5,4,4,4,4,4,4,3,3,5,3,5,4,0,0,neutral or dissatisfied
+78744,Female,Loyal Customer,31,Business travel,Business,3387,1,1,4,1,1,1,1,1,3,4,4,4,4,1,0,6,neutral or dissatisfied
+115634,Male,disloyal Customer,20,Business travel,Eco,373,2,0,2,2,2,2,2,2,5,5,4,5,5,2,2,0,neutral or dissatisfied
+38302,Female,disloyal Customer,28,Business travel,Eco,1027,2,3,3,4,2,1,1,2,1,5,5,1,5,1,125,146,neutral or dissatisfied
+110244,Male,Loyal Customer,38,Business travel,Business,3427,3,1,1,1,2,3,3,3,3,3,3,4,3,1,27,9,neutral or dissatisfied
+25493,Female,disloyal Customer,25,Business travel,Eco,516,2,5,2,4,3,2,3,3,2,5,1,2,5,3,0,0,neutral or dissatisfied
+85152,Female,Loyal Customer,25,Business travel,Eco,731,1,2,2,2,1,1,2,1,2,1,3,1,4,1,12,18,neutral or dissatisfied
+100679,Female,Loyal Customer,53,Business travel,Eco,889,3,1,4,1,4,3,3,3,3,3,3,3,3,1,71,63,neutral or dissatisfied
+26472,Female,Loyal Customer,60,Personal Travel,Eco,842,3,5,3,5,2,1,5,1,1,3,1,4,1,4,89,94,neutral or dissatisfied
+127743,Female,Loyal Customer,54,Business travel,Business,601,3,2,2,2,2,3,4,3,3,3,3,3,3,2,18,21,neutral or dissatisfied
+26048,Female,disloyal Customer,37,Business travel,Eco,432,2,3,2,3,3,2,3,3,3,4,4,4,3,3,31,17,neutral or dissatisfied
+103804,Male,Loyal Customer,31,Business travel,Eco,1048,4,1,1,1,4,4,4,2,5,4,4,4,4,4,151,152,neutral or dissatisfied
+111055,Male,disloyal Customer,50,Business travel,Business,268,2,2,2,2,5,2,5,5,3,3,1,3,2,5,7,12,neutral or dissatisfied
+11175,Female,Loyal Customer,62,Personal Travel,Eco,295,1,5,1,3,4,5,4,3,3,1,3,5,3,4,8,0,neutral or dissatisfied
+71331,Male,Loyal Customer,50,Business travel,Business,1514,1,4,4,4,1,2,2,1,1,1,1,3,1,3,0,11,neutral or dissatisfied
+44932,Female,Loyal Customer,25,Personal Travel,Business,334,4,2,4,3,3,4,3,3,2,5,4,1,4,3,8,0,neutral or dissatisfied
+25140,Female,Loyal Customer,66,Personal Travel,Eco,1249,2,4,2,3,3,5,4,3,3,2,3,4,3,4,46,44,neutral or dissatisfied
+20978,Male,Loyal Customer,12,Personal Travel,Eco,721,1,4,1,4,1,1,1,1,3,4,4,2,3,1,0,0,neutral or dissatisfied
+66211,Female,Loyal Customer,58,Business travel,Eco,460,4,2,2,2,2,2,1,4,4,4,4,3,4,2,31,92,neutral or dissatisfied
+69681,Female,Loyal Customer,32,Personal Travel,Eco,569,4,3,4,3,5,4,5,5,1,2,3,4,4,5,0,0,neutral or dissatisfied
+97266,Male,Loyal Customer,38,Personal Travel,Eco,296,3,2,3,4,2,3,2,2,4,2,3,3,4,2,14,14,neutral or dissatisfied
+15888,Female,Loyal Customer,58,Personal Travel,Eco,332,4,4,4,1,5,5,4,4,4,4,4,3,4,3,0,0,neutral or dissatisfied
+104183,Male,Loyal Customer,57,Personal Travel,Eco,349,3,4,3,4,3,2,5,4,3,4,3,5,4,5,129,134,neutral or dissatisfied
+38147,Female,Loyal Customer,66,Personal Travel,Eco,1185,2,5,2,2,2,4,4,1,1,2,1,5,1,3,0,0,neutral or dissatisfied
+37919,Female,Loyal Customer,36,Personal Travel,Eco,997,3,2,4,4,4,1,1,4,3,4,4,1,3,1,251,221,neutral or dissatisfied
+125980,Female,Loyal Customer,39,Business travel,Business,3405,2,3,3,3,3,4,3,2,2,2,2,4,2,1,6,0,neutral or dissatisfied
+79993,Male,Loyal Customer,7,Personal Travel,Eco,1096,3,2,3,3,2,3,2,2,2,1,3,4,3,2,48,77,neutral or dissatisfied
+71581,Male,Loyal Customer,58,Business travel,Business,2212,3,2,2,2,2,1,2,3,3,3,3,3,3,4,14,33,neutral or dissatisfied
+97141,Male,disloyal Customer,31,Business travel,Business,1164,1,1,1,3,1,1,1,1,3,2,3,1,2,1,4,0,neutral or dissatisfied
+123058,Male,disloyal Customer,44,Business travel,Business,590,3,3,3,1,1,3,1,1,3,3,5,3,5,1,0,0,neutral or dissatisfied
+68106,Male,Loyal Customer,18,Personal Travel,Eco,813,1,4,1,3,4,1,4,4,3,1,3,1,4,4,7,0,neutral or dissatisfied
+33114,Female,Loyal Customer,26,Personal Travel,Eco,102,3,5,3,2,5,3,5,5,4,4,5,3,2,5,0,0,neutral or dissatisfied
+31411,Male,disloyal Customer,22,Business travel,Eco,1387,1,1,1,2,1,1,1,1,4,2,3,4,4,1,18,0,neutral or dissatisfied
+31780,Female,Loyal Customer,18,Personal Travel,Eco,602,3,2,3,3,4,3,4,4,1,2,3,2,3,4,18,28,neutral or dissatisfied
+85077,Male,disloyal Customer,30,Business travel,Business,731,3,3,3,5,5,3,5,5,4,3,5,3,5,5,0,0,neutral or dissatisfied
+4945,Male,Loyal Customer,29,Personal Travel,Eco,334,2,5,2,5,2,2,2,2,5,4,5,4,4,2,0,0,neutral or dissatisfied
+85922,Female,Loyal Customer,43,Personal Travel,Eco,761,4,4,4,5,5,4,4,5,5,4,5,3,5,4,78,81,neutral or dissatisfied
+80321,Female,Loyal Customer,60,Personal Travel,Eco,746,2,4,2,4,5,4,3,4,4,2,4,3,4,2,18,21,neutral or dissatisfied
+21537,Female,Loyal Customer,21,Personal Travel,Eco,377,2,4,2,1,3,2,3,3,3,5,4,4,4,3,7,20,neutral or dissatisfied
+79214,Female,Loyal Customer,15,Personal Travel,Eco,1990,1,1,1,3,3,1,3,3,4,4,4,4,4,3,0,0,neutral or dissatisfied
+340,Male,Loyal Customer,16,Personal Travel,Eco,853,3,5,3,1,2,3,2,2,5,3,4,5,5,2,0,0,neutral or dissatisfied
+19673,Male,disloyal Customer,29,Business travel,Eco,409,3,0,3,4,1,3,1,1,1,4,4,5,3,1,40,34,neutral or dissatisfied
+11286,Female,Loyal Customer,53,Personal Travel,Eco,201,4,2,4,4,2,4,4,5,5,4,3,4,5,4,0,6,neutral or dissatisfied
+116658,Female,Loyal Customer,57,Business travel,Eco Plus,308,3,5,4,5,4,3,3,3,3,3,3,3,3,2,11,13,neutral or dissatisfied
+116811,Male,disloyal Customer,33,Business travel,Business,370,4,5,5,3,3,5,3,3,5,5,4,4,5,3,0,0,neutral or dissatisfied
+13666,Female,disloyal Customer,38,Business travel,Eco,462,2,0,2,3,1,2,1,1,4,5,4,3,3,1,0,0,neutral or dissatisfied
+36796,Male,Loyal Customer,44,Personal Travel,Eco,2611,3,3,2,1,2,5,5,2,5,5,1,5,5,5,21,17,neutral or dissatisfied
+91856,Female,Loyal Customer,63,Personal Travel,Eco,1797,2,5,2,3,5,5,4,1,1,2,1,5,1,5,11,10,neutral or dissatisfied
+29992,Female,disloyal Customer,26,Business travel,Eco,31,4,0,4,1,3,4,3,3,5,3,5,5,2,3,0,0,neutral or dissatisfied
+87548,Male,Loyal Customer,23,Personal Travel,Business,743,3,5,3,2,1,3,1,1,3,3,5,4,5,1,25,25,neutral or dissatisfied
+101826,Female,Loyal Customer,68,Personal Travel,Eco,1521,3,5,2,3,3,5,5,2,2,2,2,4,2,3,7,0,neutral or dissatisfied
+1639,Female,Loyal Customer,8,Personal Travel,Eco Plus,999,1,4,1,4,4,1,4,4,4,1,4,2,4,4,5,11,neutral or dissatisfied
+55772,Female,Loyal Customer,53,Business travel,Eco,599,1,4,4,4,3,4,3,1,1,1,1,1,1,3,8,2,neutral or dissatisfied
+70139,Male,Loyal Customer,66,Personal Travel,Eco,460,3,5,3,2,3,3,1,3,3,3,5,5,4,3,0,0,neutral or dissatisfied
+8388,Female,Loyal Customer,68,Personal Travel,Eco Plus,701,3,4,3,1,2,2,1,5,5,3,1,2,5,5,14,26,neutral or dissatisfied
+63423,Female,Loyal Customer,42,Personal Travel,Eco,447,1,4,2,2,4,5,4,4,4,2,4,1,4,3,0,0,neutral or dissatisfied
+17775,Male,disloyal Customer,37,Business travel,Eco,1214,1,1,1,2,1,1,3,1,3,1,5,4,4,1,0,22,neutral or dissatisfied
+10150,Female,Loyal Customer,7,Personal Travel,Eco,1157,2,5,2,2,1,2,1,1,3,5,4,3,4,1,0,0,neutral or dissatisfied
+123885,Female,disloyal Customer,43,Business travel,Eco,203,2,4,2,4,4,2,2,4,3,5,4,3,3,4,0,6,neutral or dissatisfied
+56104,Female,disloyal Customer,25,Business travel,Eco,2402,2,2,2,4,2,2,5,2,3,1,4,3,3,2,0,0,neutral or dissatisfied
+25172,Female,Loyal Customer,36,Personal Travel,Eco,369,2,5,2,1,2,2,1,2,1,1,3,3,2,2,0,0,neutral or dissatisfied
+97634,Female,Loyal Customer,59,Personal Travel,Eco,748,1,1,1,4,4,4,4,1,1,1,1,2,1,2,14,26,neutral or dissatisfied
+117602,Male,Loyal Customer,31,Business travel,Business,3413,4,1,1,1,4,4,4,4,1,4,4,4,4,4,0,0,neutral or dissatisfied
+8270,Female,Loyal Customer,56,Personal Travel,Eco,125,1,1,1,2,4,2,2,1,1,1,4,2,1,2,0,0,neutral or dissatisfied
+69151,Male,Loyal Customer,29,Business travel,Eco Plus,2248,2,5,5,5,2,2,2,3,3,2,3,2,1,2,12,25,neutral or dissatisfied
+81035,Female,Loyal Customer,38,Business travel,Business,1399,1,4,4,4,2,2,2,1,1,1,1,3,1,1,15,44,neutral or dissatisfied
+92643,Female,Loyal Customer,40,Personal Travel,Eco,453,3,5,3,2,1,3,1,1,2,5,4,2,2,1,0,0,neutral or dissatisfied
+71826,Female,Loyal Customer,18,Business travel,Business,1726,2,2,2,2,2,2,2,2,3,3,3,1,3,2,0,0,neutral or dissatisfied
+17744,Male,disloyal Customer,23,Business travel,Eco,456,3,4,3,4,4,3,4,4,3,2,4,2,3,4,100,84,neutral or dissatisfied
+63201,Male,Loyal Customer,28,Business travel,Business,337,2,5,5,5,2,3,2,2,1,1,3,2,4,2,19,27,neutral or dissatisfied
+63993,Female,Loyal Customer,37,Business travel,Eco,612,2,5,5,5,2,2,2,2,1,2,3,3,3,2,5,5,neutral or dissatisfied
+11950,Female,Loyal Customer,36,Personal Travel,Eco,781,2,3,2,3,3,2,4,3,3,3,2,3,3,3,32,16,neutral or dissatisfied
+90967,Male,Loyal Customer,34,Business travel,Business,404,1,3,3,3,5,3,3,1,1,2,1,2,1,3,14,12,neutral or dissatisfied
+117867,Male,disloyal Customer,25,Business travel,Business,255,4,0,5,1,4,5,4,4,4,4,5,5,5,4,24,17,neutral or dissatisfied
+68390,Male,disloyal Customer,26,Business travel,Business,1045,1,1,1,5,4,1,4,4,3,5,5,3,4,4,0,0,neutral or dissatisfied
+14174,Female,Loyal Customer,36,Business travel,Eco,692,3,2,2,2,3,3,3,3,2,1,4,4,4,3,0,0,neutral or dissatisfied
+70212,Male,Loyal Customer,21,Personal Travel,Eco,258,4,4,4,1,3,4,3,3,3,1,4,5,2,3,0,0,neutral or dissatisfied
+13394,Male,disloyal Customer,27,Business travel,Eco,456,2,0,2,3,5,2,5,5,4,3,1,5,3,5,0,0,neutral or dissatisfied
+30293,Female,disloyal Customer,42,Business travel,Eco,1476,3,3,3,3,5,3,2,5,3,4,3,3,3,5,0,6,neutral or dissatisfied
+124844,Female,Loyal Customer,38,Personal Travel,Eco,280,3,4,3,3,3,3,3,3,3,3,5,5,4,3,7,0,neutral or dissatisfied
+274,Female,disloyal Customer,27,Business travel,Business,802,4,3,3,4,1,3,1,1,3,3,3,3,3,1,0,0,neutral or dissatisfied
+117590,Female,Loyal Customer,33,Business travel,Business,872,3,2,2,2,1,1,1,3,3,3,3,2,3,2,0,0,neutral or dissatisfied
+12131,Male,Loyal Customer,30,Personal Travel,Eco Plus,1034,2,4,2,2,5,2,5,5,4,5,5,4,4,5,0,0,neutral or dissatisfied
+21602,Female,disloyal Customer,20,Business travel,Eco,780,4,4,4,1,5,4,5,5,2,5,2,1,5,5,73,83,neutral or dissatisfied
+36073,Female,disloyal Customer,25,Business travel,Eco,399,2,0,1,5,4,1,4,4,1,4,3,2,4,4,0,0,neutral or dissatisfied
+128085,Male,Loyal Customer,9,Business travel,Business,2845,1,4,4,4,2,1,1,3,3,2,4,1,2,1,11,23,neutral or dissatisfied
+44435,Female,Loyal Customer,33,Personal Travel,Eco,542,4,5,4,2,4,4,4,4,3,5,4,4,4,4,9,0,neutral or dissatisfied
+100148,Male,Loyal Customer,65,Business travel,Eco,725,2,3,4,3,2,2,2,2,2,5,3,2,3,2,8,0,neutral or dissatisfied
+97355,Female,disloyal Customer,26,Business travel,Eco,443,1,0,1,5,5,1,5,5,5,2,5,2,4,5,33,44,neutral or dissatisfied
+5026,Female,Loyal Customer,48,Personal Travel,Business,303,2,4,2,2,5,4,5,2,2,2,2,4,2,3,0,2,neutral or dissatisfied
+120155,Female,Loyal Customer,34,Business travel,Business,2378,4,5,5,5,4,4,4,2,4,4,4,4,2,4,0,36,neutral or dissatisfied
+105359,Female,Loyal Customer,31,Personal Travel,Eco,528,2,4,4,2,4,4,4,4,3,4,4,3,5,4,0,0,neutral or dissatisfied
+28235,Male,disloyal Customer,10,Business travel,Eco,1009,2,3,3,3,3,3,3,3,4,2,2,1,3,3,0,0,neutral or dissatisfied
+9035,Male,Loyal Customer,60,Business travel,Eco,173,3,5,5,5,3,3,3,3,2,5,3,1,3,3,49,49,neutral or dissatisfied
+76741,Male,disloyal Customer,35,Business travel,Business,205,3,3,3,3,1,3,1,1,4,5,4,5,5,1,0,0,neutral or dissatisfied
+74002,Female,Loyal Customer,21,Personal Travel,Eco,1972,1,2,1,3,1,1,1,1,3,3,4,3,3,1,0,0,neutral or dissatisfied
+85623,Female,Loyal Customer,54,Personal Travel,Eco,259,1,5,1,1,1,1,2,2,2,1,2,5,2,2,0,4,neutral or dissatisfied
+45315,Male,disloyal Customer,32,Business travel,Eco,188,3,3,2,2,2,2,2,2,1,4,3,3,3,2,0,0,neutral or dissatisfied
+125683,Female,Loyal Customer,52,Business travel,Business,3404,1,4,4,4,4,3,3,1,1,1,1,4,1,1,0,0,neutral or dissatisfied
+124790,Female,Loyal Customer,53,Business travel,Business,280,3,5,5,5,1,4,4,3,3,3,3,2,3,1,74,100,neutral or dissatisfied
+24567,Male,Loyal Customer,60,Personal Travel,Eco,696,2,4,2,1,3,2,3,3,4,2,5,3,5,3,0,0,neutral or dissatisfied
+107778,Female,Loyal Customer,9,Personal Travel,Eco Plus,405,3,4,3,4,2,3,2,2,5,5,4,4,4,2,0,0,neutral or dissatisfied
+66517,Female,Loyal Customer,59,Personal Travel,Eco,447,3,5,3,4,2,5,5,1,1,3,1,4,1,3,8,9,neutral or dissatisfied
+79427,Male,Loyal Customer,49,Personal Travel,Eco,502,3,5,3,3,2,3,4,2,5,4,5,5,5,2,59,41,neutral or dissatisfied
+76140,Female,disloyal Customer,25,Business travel,Eco,689,3,3,3,4,5,3,2,5,1,5,4,4,3,5,0,0,neutral or dissatisfied
+98025,Male,Loyal Customer,44,Business travel,Eco,1014,4,4,4,4,4,4,4,4,1,2,4,4,3,4,0,13,neutral or dissatisfied
+7535,Male,Loyal Customer,54,Personal Travel,Eco,762,3,1,3,4,1,3,1,1,4,5,3,1,4,1,14,21,neutral or dissatisfied
+17161,Male,disloyal Customer,25,Business travel,Eco,643,3,0,2,4,2,2,2,2,5,1,1,1,4,2,0,20,neutral or dissatisfied
+116381,Male,Loyal Customer,52,Personal Travel,Eco,372,4,4,4,4,2,4,2,2,4,3,5,3,4,2,0,0,neutral or dissatisfied
+43426,Female,Loyal Customer,17,Business travel,Eco Plus,463,2,1,5,1,2,2,2,2,3,3,4,1,3,2,29,54,neutral or dissatisfied
+61566,Female,Loyal Customer,66,Personal Travel,Eco Plus,2419,1,4,1,4,2,5,4,4,4,1,4,5,4,4,17,0,neutral or dissatisfied
+126215,Male,Loyal Customer,49,Business travel,Business,2951,4,5,5,5,1,2,2,4,4,4,4,3,4,2,2,0,neutral or dissatisfied
+39678,Male,Loyal Customer,74,Business travel,Business,3321,1,5,5,5,4,1,2,1,1,1,1,3,1,1,19,48,neutral or dissatisfied
+88386,Male,Loyal Customer,73,Business travel,Business,2736,1,5,5,5,2,3,2,1,1,1,1,4,1,3,0,0,neutral or dissatisfied
+91560,Male,Loyal Customer,12,Personal Travel,Eco,680,4,4,4,2,3,4,3,3,4,2,5,3,4,3,0,0,neutral or dissatisfied
+83129,Male,Loyal Customer,31,Personal Travel,Eco,983,3,5,3,1,2,3,2,2,4,2,4,5,4,2,0,0,neutral or dissatisfied
+69494,Female,Loyal Customer,63,Personal Travel,Eco Plus,1096,1,0,1,5,2,4,5,2,2,1,4,1,2,4,0,24,neutral or dissatisfied
+19652,Female,Loyal Customer,56,Business travel,Eco,763,1,3,3,3,2,4,3,1,1,1,1,3,1,3,0,0,neutral or dissatisfied
+120909,Male,disloyal Customer,27,Business travel,Business,920,3,3,3,4,2,3,2,2,5,4,4,3,5,2,13,0,neutral or dissatisfied
+65043,Male,Loyal Customer,7,Personal Travel,Eco,190,4,5,4,3,5,4,5,5,3,3,4,4,5,5,58,50,neutral or dissatisfied
+91645,Male,Loyal Customer,18,Personal Travel,Eco,1199,2,3,2,1,3,2,3,3,3,3,3,2,5,3,5,0,neutral or dissatisfied
+3101,Female,Loyal Customer,13,Personal Travel,Eco,594,3,5,3,4,5,3,5,5,5,5,4,4,2,5,0,0,neutral or dissatisfied
+42996,Male,disloyal Customer,37,Business travel,Eco,192,2,5,2,3,3,2,3,3,1,5,1,5,1,3,65,62,neutral or dissatisfied
+105739,Female,Loyal Customer,40,Business travel,Business,1841,3,2,2,2,2,3,3,3,3,3,3,3,3,3,7,0,neutral or dissatisfied
+73961,Female,Loyal Customer,68,Personal Travel,Eco,2267,4,5,4,1,4,3,4,2,2,4,2,5,2,3,0,0,neutral or dissatisfied
+40300,Male,Loyal Customer,37,Personal Travel,Eco,402,4,5,4,3,3,4,3,3,5,4,5,4,4,3,0,1,neutral or dissatisfied
+75033,Male,Loyal Customer,45,Personal Travel,Eco,236,4,5,4,3,1,4,1,1,4,5,5,5,4,1,0,0,neutral or dissatisfied
+14403,Male,Loyal Customer,39,Personal Travel,Eco,789,4,5,3,3,3,4,4,4,5,5,5,4,4,4,160,144,neutral or dissatisfied
+123707,Female,Loyal Customer,66,Personal Travel,Eco,214,1,0,1,4,5,5,5,5,5,1,3,5,5,5,0,0,neutral or dissatisfied
+80209,Female,Loyal Customer,26,Personal Travel,Eco Plus,2475,4,3,5,4,5,1,1,3,3,3,5,1,5,1,119,99,neutral or dissatisfied
+101732,Female,Loyal Customer,44,Personal Travel,Eco,1216,1,3,1,3,1,2,3,5,5,1,5,1,5,1,23,0,neutral or dissatisfied
+26062,Male,Loyal Customer,31,Business travel,Eco Plus,432,2,1,1,1,2,2,2,2,3,3,4,3,4,2,18,22,neutral or dissatisfied
+3439,Male,Loyal Customer,52,Personal Travel,Eco,296,3,5,3,1,2,3,2,2,1,3,3,3,3,2,0,0,neutral or dissatisfied
+25102,Female,Loyal Customer,10,Personal Travel,Eco,369,3,3,3,4,4,3,2,4,3,5,1,4,1,4,0,0,neutral or dissatisfied
+23814,Female,Loyal Customer,34,Personal Travel,Eco,374,4,2,4,3,2,4,2,2,4,3,3,2,3,2,0,0,neutral or dissatisfied
+107440,Male,Loyal Customer,9,Personal Travel,Eco,523,4,5,4,2,4,4,4,4,4,5,5,5,4,4,0,0,neutral or dissatisfied
+107582,Female,Loyal Customer,25,Personal Travel,Eco Plus,1521,2,2,2,3,5,2,5,5,2,2,3,4,3,5,47,41,neutral or dissatisfied
+47359,Male,disloyal Customer,51,Business travel,Eco,599,2,3,2,3,1,2,1,1,2,2,4,4,4,1,0,0,neutral or dissatisfied
+65988,Male,Loyal Customer,58,Business travel,Eco Plus,1372,1,0,0,2,4,1,2,4,1,1,2,2,3,4,0,0,neutral or dissatisfied
+106194,Female,Loyal Customer,28,Personal Travel,Eco,436,2,5,2,2,3,2,3,3,5,5,4,4,4,3,0,0,neutral or dissatisfied
+51423,Female,Loyal Customer,31,Personal Travel,Eco Plus,250,4,5,4,3,4,4,3,4,4,5,5,5,5,4,0,0,neutral or dissatisfied
+25281,Male,disloyal Customer,22,Business travel,Eco,321,2,4,2,3,3,2,3,3,5,4,1,2,3,3,18,8,neutral or dissatisfied
+16906,Male,Loyal Customer,69,Personal Travel,Eco,746,3,4,3,5,5,3,5,5,4,4,5,5,5,5,13,4,neutral or dissatisfied
+23068,Male,Loyal Customer,50,Personal Travel,Eco,820,4,5,4,2,5,4,5,5,2,5,1,4,5,5,0,0,neutral or dissatisfied
+124994,Female,Loyal Customer,45,Business travel,Eco,184,2,2,2,2,2,4,4,2,2,2,2,2,2,2,0,0,neutral or dissatisfied
+5070,Male,Loyal Customer,35,Business travel,Eco,224,1,5,5,5,1,1,1,1,2,2,4,1,3,1,0,0,neutral or dissatisfied
+44335,Male,disloyal Customer,21,Business travel,Eco,230,4,4,4,2,2,4,2,2,2,1,2,5,2,2,0,0,neutral or dissatisfied
+26960,Female,Loyal Customer,27,Personal Travel,Business,867,4,4,4,3,5,4,5,5,2,4,5,3,5,5,0,10,neutral or dissatisfied
+40483,Female,Loyal Customer,58,Personal Travel,Eco,175,3,4,3,2,5,4,4,4,4,3,4,3,4,5,0,1,neutral or dissatisfied
+12395,Female,disloyal Customer,27,Business travel,Eco,201,1,3,0,3,5,0,5,5,2,3,4,3,3,5,5,0,neutral or dissatisfied
+117301,Male,Loyal Customer,27,Business travel,Eco Plus,325,3,2,2,2,3,3,3,3,1,2,3,3,4,3,4,0,neutral or dissatisfied
+75878,Male,Loyal Customer,22,Personal Travel,Eco,1972,3,0,3,2,4,3,4,4,4,4,4,3,5,4,0,0,neutral or dissatisfied
+41974,Male,Loyal Customer,24,Personal Travel,Eco,525,2,2,2,4,2,2,2,2,2,5,3,2,4,2,54,45,neutral or dissatisfied
+73476,Female,Loyal Customer,39,Personal Travel,Eco,1120,2,4,2,3,5,2,5,5,3,3,4,5,5,5,9,5,neutral or dissatisfied
+104708,Female,disloyal Customer,39,Business travel,Business,1865,1,1,1,1,1,1,1,1,5,5,5,3,5,1,19,13,neutral or dissatisfied
+73706,Male,disloyal Customer,25,Business travel,Eco,192,2,1,2,3,3,2,3,3,2,4,4,2,4,3,0,0,neutral or dissatisfied
+11546,Male,Loyal Customer,45,Personal Travel,Business,771,3,4,4,3,3,5,5,3,3,4,4,5,3,5,0,0,neutral or dissatisfied
+50555,Male,Loyal Customer,44,Personal Travel,Eco,250,2,5,2,3,3,2,3,3,5,4,5,5,4,3,0,0,neutral or dissatisfied
+79943,Female,Loyal Customer,25,Business travel,Business,3845,2,5,5,5,2,2,2,2,4,1,2,3,2,2,3,15,neutral or dissatisfied
+14139,Female,Loyal Customer,13,Personal Travel,Eco,413,3,4,2,2,5,2,5,5,5,2,4,4,5,5,101,93,neutral or dissatisfied
+97708,Female,disloyal Customer,25,Business travel,Business,456,4,0,4,4,5,4,5,5,3,4,4,3,5,5,0,0,neutral or dissatisfied
+79308,Female,Loyal Customer,36,Business travel,Business,2925,1,1,1,1,1,1,1,3,2,3,3,1,2,1,0,29,neutral or dissatisfied
+50755,Female,Loyal Customer,47,Personal Travel,Eco,156,1,4,1,3,5,4,5,4,4,1,4,4,4,3,0,0,neutral or dissatisfied
+120015,Female,Loyal Customer,55,Personal Travel,Eco,328,3,0,3,4,2,5,5,2,2,3,2,4,2,4,0,0,neutral or dissatisfied
+69481,Female,disloyal Customer,27,Business travel,Business,1096,1,1,1,1,3,1,3,3,5,3,5,4,5,3,0,0,neutral or dissatisfied
+126922,Female,Loyal Customer,66,Personal Travel,Business,370,2,1,2,3,3,3,4,2,2,2,5,4,2,3,0,0,neutral or dissatisfied
+83569,Female,Loyal Customer,22,Business travel,Business,1739,3,5,5,5,3,3,3,3,2,4,3,3,4,3,0,0,neutral or dissatisfied
+105027,Female,Loyal Customer,49,Business travel,Business,2567,2,5,5,5,1,2,3,2,2,2,2,3,2,1,45,40,neutral or dissatisfied
+126396,Female,Loyal Customer,39,Personal Travel,Eco,650,1,2,1,4,2,1,5,2,1,5,3,3,4,2,8,0,neutral or dissatisfied
+36419,Female,disloyal Customer,17,Business travel,Eco,369,1,3,1,3,4,1,4,4,1,5,4,2,4,4,36,46,neutral or dissatisfied
+10667,Female,Loyal Customer,34,Business travel,Business,316,3,4,3,4,4,3,3,3,3,3,3,2,3,2,0,0,neutral or dissatisfied
+8689,Male,disloyal Customer,29,Business travel,Business,280,2,2,2,2,3,2,4,3,4,4,2,1,2,3,0,4,neutral or dissatisfied
+115409,Female,disloyal Customer,50,Business travel,Eco,446,2,4,2,3,4,2,4,4,4,3,4,2,3,4,12,9,neutral or dissatisfied
+57878,Male,disloyal Customer,48,Business travel,Business,305,3,3,3,5,1,3,1,1,4,2,5,5,4,1,0,0,neutral or dissatisfied
+26961,Female,Loyal Customer,58,Personal Travel,Business,867,3,3,3,1,3,2,3,5,5,3,4,1,5,3,0,0,neutral or dissatisfied
+98936,Female,Loyal Customer,34,Business travel,Business,2554,4,1,2,1,5,3,4,4,4,4,4,4,4,4,0,3,neutral or dissatisfied
+30174,Male,Loyal Customer,62,Personal Travel,Eco,539,2,5,2,2,3,2,3,3,5,2,5,3,5,3,0,0,neutral or dissatisfied
+53233,Female,Loyal Customer,18,Personal Travel,Eco,589,3,4,3,1,4,3,4,4,3,4,4,4,4,4,4,0,neutral or dissatisfied
+33092,Female,Loyal Customer,31,Personal Travel,Eco,163,4,4,4,2,5,4,4,5,5,3,5,5,4,5,26,32,neutral or dissatisfied
+24487,Male,Loyal Customer,21,Business travel,Business,547,3,1,1,1,3,3,3,3,2,3,4,3,3,3,106,116,neutral or dissatisfied
+21494,Female,Loyal Customer,70,Personal Travel,Eco,306,2,4,2,5,1,3,1,1,1,2,1,3,1,5,5,0,neutral or dissatisfied
+79736,Male,Loyal Customer,63,Business travel,Eco Plus,762,4,3,3,3,4,4,4,4,2,1,3,2,3,4,0,0,neutral or dissatisfied
+68363,Female,Loyal Customer,41,Business travel,Business,2072,2,3,3,3,1,3,3,2,2,2,2,2,2,2,0,0,neutral or dissatisfied
+121909,Female,Loyal Customer,39,Personal Travel,Eco,366,3,1,3,3,2,3,2,2,4,4,2,4,2,2,2,0,neutral or dissatisfied
+60733,Male,Loyal Customer,55,Personal Travel,Eco,1605,2,4,2,4,3,2,2,3,5,3,4,5,4,3,0,0,neutral or dissatisfied
+34181,Male,Loyal Customer,58,Business travel,Eco,779,2,4,4,4,2,2,2,2,3,4,2,4,2,2,0,8,neutral or dissatisfied
+19263,Female,Loyal Customer,51,Personal Travel,Eco,802,2,4,2,4,2,3,4,3,3,2,3,1,3,4,0,0,neutral or dissatisfied
+116229,Female,Loyal Customer,23,Personal Travel,Eco,417,1,5,4,5,2,4,2,2,4,5,5,5,1,2,12,14,neutral or dissatisfied
+127469,Female,disloyal Customer,36,Business travel,Business,2075,1,1,1,3,4,1,4,4,4,4,4,5,5,4,0,0,neutral or dissatisfied
+43522,Female,disloyal Customer,19,Business travel,Eco,752,3,3,3,4,2,3,2,2,4,2,4,1,3,2,0,0,neutral or dissatisfied
+946,Male,Loyal Customer,56,Business travel,Business,140,4,1,1,1,2,3,3,2,2,2,4,3,2,4,15,21,neutral or dissatisfied
+45939,Male,Loyal Customer,70,Personal Travel,Eco,563,1,5,1,2,1,1,1,1,5,3,5,3,4,1,0,0,neutral or dissatisfied
+118676,Female,Loyal Customer,46,Business travel,Business,3703,2,3,3,3,2,4,3,1,1,1,2,3,1,3,37,42,neutral or dissatisfied
+45435,Male,disloyal Customer,39,Business travel,Eco,458,2,3,2,3,4,2,4,4,1,2,3,2,4,4,116,122,neutral or dissatisfied
+72436,Male,disloyal Customer,27,Business travel,Business,1121,4,4,4,4,4,4,4,4,5,5,5,3,4,4,6,2,neutral or dissatisfied
+117189,Female,Loyal Customer,65,Personal Travel,Eco,304,2,5,3,4,2,4,4,4,4,3,4,3,4,3,28,21,neutral or dissatisfied
+77992,Female,Loyal Customer,48,Business travel,Eco,214,2,2,5,2,4,3,3,2,2,2,2,4,2,1,0,0,neutral or dissatisfied
+76928,Male,Loyal Customer,32,Business travel,Eco,1823,2,3,3,3,2,2,2,2,1,5,2,1,4,2,2,0,neutral or dissatisfied
+15295,Female,Loyal Customer,56,Personal Travel,Eco Plus,500,3,4,3,3,3,5,4,3,3,3,3,5,3,4,0,0,neutral or dissatisfied
+52001,Male,Loyal Customer,70,Personal Travel,Eco,1119,1,4,1,4,4,1,4,4,4,3,5,3,4,4,0,0,neutral or dissatisfied
+74555,Male,Loyal Customer,22,Business travel,Business,2806,4,1,1,1,4,4,4,4,2,4,3,2,3,4,0,0,neutral or dissatisfied
+126832,Male,Loyal Customer,49,Business travel,Eco,2296,2,5,5,5,2,2,2,2,3,2,2,1,3,2,0,0,neutral or dissatisfied
+79083,Male,Loyal Customer,70,Personal Travel,Eco,306,4,4,4,5,5,4,5,5,5,4,5,4,4,5,0,0,neutral or dissatisfied
+64398,Male,Loyal Customer,7,Personal Travel,Eco,1172,2,2,2,3,2,2,2,2,4,4,3,1,3,2,0,0,neutral or dissatisfied
+73211,Male,Loyal Customer,14,Personal Travel,Eco,1258,1,4,1,3,4,1,4,4,5,5,4,3,4,4,0,10,neutral or dissatisfied
+6931,Female,Loyal Customer,62,Personal Travel,Business,588,4,5,4,3,4,4,4,5,5,4,4,5,5,3,23,46,neutral or dissatisfied
+117507,Male,Loyal Customer,57,Personal Travel,Eco,507,2,5,3,2,5,3,5,5,4,4,4,5,4,5,7,0,neutral or dissatisfied
+100075,Female,Loyal Customer,34,Business travel,Eco Plus,289,2,4,3,3,2,2,2,2,4,1,4,3,3,2,0,0,neutral or dissatisfied
+29706,Female,Loyal Customer,69,Personal Travel,Eco,1542,4,5,4,2,3,4,5,5,5,4,5,5,5,4,0,0,neutral or dissatisfied
+94879,Female,Loyal Customer,48,Business travel,Business,189,3,4,5,5,2,4,4,3,3,2,3,3,3,1,9,3,neutral or dissatisfied
+23383,Male,Loyal Customer,23,Personal Travel,Eco Plus,1014,3,3,3,3,4,3,4,4,4,5,2,3,3,4,53,44,neutral or dissatisfied
+27831,Female,Loyal Customer,66,Personal Travel,Eco,1533,3,4,3,3,4,4,4,1,1,3,1,4,1,5,5,0,neutral or dissatisfied
+91437,Female,Loyal Customer,33,Personal Travel,Business,859,2,5,2,4,3,4,5,5,5,2,5,3,5,5,6,2,neutral or dissatisfied
+74004,Female,Loyal Customer,56,Personal Travel,Eco,1972,2,5,2,4,5,4,4,3,3,2,2,5,3,3,0,1,neutral or dissatisfied
+35492,Male,Loyal Customer,8,Personal Travel,Eco,1028,2,5,2,4,4,2,4,4,3,3,4,4,5,4,11,0,neutral or dissatisfied
+105318,Female,Loyal Customer,32,Personal Travel,Business,452,4,5,4,2,3,4,3,3,2,2,4,1,2,3,0,0,neutral or dissatisfied
+42780,Male,Loyal Customer,20,Personal Travel,Eco,744,2,1,1,4,5,1,2,5,2,4,3,1,3,5,52,43,neutral or dissatisfied
+109226,Female,Loyal Customer,27,Personal Travel,Eco,401,3,1,3,3,1,3,1,1,4,4,3,4,4,1,0,0,neutral or dissatisfied
+33072,Female,Loyal Customer,47,Personal Travel,Eco,163,3,1,3,2,3,2,3,4,4,3,4,4,4,2,0,0,neutral or dissatisfied
+32609,Male,Loyal Customer,45,Business travel,Business,163,3,4,4,4,2,3,3,3,3,3,3,4,3,4,0,0,neutral or dissatisfied
+33362,Female,Loyal Customer,34,Business travel,Business,2355,2,2,2,2,4,2,4,2,2,2,2,1,2,3,0,0,neutral or dissatisfied
+32984,Female,Loyal Customer,37,Personal Travel,Eco,216,2,4,2,3,5,2,5,5,4,2,3,4,4,5,0,0,neutral or dissatisfied
+1837,Male,Loyal Customer,11,Personal Travel,Eco,408,3,2,4,4,1,4,1,1,2,2,4,4,3,1,29,18,neutral or dissatisfied
+31204,Female,Loyal Customer,21,Business travel,Business,628,2,5,5,5,2,2,2,2,1,1,4,4,4,2,1,8,neutral or dissatisfied
+45251,Female,Loyal Customer,15,Personal Travel,Eco Plus,1013,4,2,4,3,4,4,4,4,3,1,3,4,3,4,0,0,neutral or dissatisfied
+97379,Male,Loyal Customer,43,Personal Travel,Eco,843,3,5,3,1,1,3,1,1,3,2,4,5,5,1,31,40,neutral or dissatisfied
+9996,Female,Loyal Customer,37,Personal Travel,Eco,357,3,4,3,1,3,4,4,3,5,4,5,4,3,4,217,206,neutral or dissatisfied
+99879,Female,disloyal Customer,22,Business travel,Eco,1436,2,2,2,5,2,2,2,4,3,5,4,2,3,2,196,205,neutral or dissatisfied
+93767,Female,Loyal Customer,61,Personal Travel,Eco,368,3,4,3,3,3,4,4,4,4,3,4,2,4,1,4,1,neutral or dissatisfied
+85492,Female,Loyal Customer,53,Personal Travel,Eco,106,3,5,3,2,2,2,5,1,1,3,1,3,1,1,3,2,neutral or dissatisfied
+14730,Male,Loyal Customer,17,Personal Travel,Eco Plus,419,3,3,3,1,5,3,5,5,1,4,3,2,1,5,0,0,neutral or dissatisfied
+355,Male,Loyal Customer,16,Personal Travel,Eco Plus,821,2,3,2,3,5,2,5,5,4,1,2,3,2,5,0,0,neutral or dissatisfied
+101009,Male,Loyal Customer,36,Business travel,Eco,564,3,1,1,1,3,3,3,3,3,5,2,3,2,3,6,13,neutral or dissatisfied
+21572,Female,Loyal Customer,61,Business travel,Eco Plus,331,2,2,3,2,5,4,4,3,3,2,3,4,3,1,0,0,neutral or dissatisfied
+14812,Male,Loyal Customer,29,Personal Travel,Eco,95,4,1,4,4,1,4,2,1,3,1,4,2,4,1,0,8,neutral or dissatisfied
+107124,Male,disloyal Customer,20,Business travel,Eco,842,3,3,3,4,4,3,4,4,1,5,4,2,3,4,8,0,neutral or dissatisfied
+49309,Male,Loyal Customer,26,Business travel,Business,2758,4,5,5,5,2,2,4,2,3,5,3,3,4,2,0,0,neutral or dissatisfied
+62539,Female,Loyal Customer,56,Business travel,Business,1744,2,4,4,4,3,2,4,2,2,2,2,4,2,3,0,0,neutral or dissatisfied
+94840,Male,Loyal Customer,33,Business travel,Eco,319,4,5,5,5,4,3,4,4,1,1,4,1,4,4,3,1,neutral or dissatisfied
+25152,Female,Loyal Customer,68,Personal Travel,Eco Plus,406,4,4,4,5,3,5,4,2,2,4,2,4,2,4,19,14,neutral or dissatisfied
+25606,Female,disloyal Customer,24,Business travel,Eco,526,3,0,3,2,5,3,2,5,3,3,2,2,5,5,29,36,neutral or dissatisfied
+125720,Male,Loyal Customer,64,Personal Travel,Eco,899,2,4,2,1,5,2,5,5,4,5,4,3,5,5,2,0,neutral or dissatisfied
+3449,Male,Loyal Customer,34,Personal Travel,Eco,213,2,4,2,4,3,2,3,3,5,4,5,4,5,3,0,0,neutral or dissatisfied
+99371,Male,Loyal Customer,36,Business travel,Eco Plus,409,2,3,4,3,2,2,2,2,1,5,3,1,4,2,36,26,neutral or dissatisfied
+93721,Female,Loyal Customer,20,Business travel,Business,630,3,1,1,1,3,3,3,3,2,4,4,2,4,3,11,3,neutral or dissatisfied
+97229,Male,Loyal Customer,46,Business travel,Business,3859,1,5,5,5,4,4,4,1,1,2,1,3,1,2,1,1,neutral or dissatisfied
+73822,Female,Loyal Customer,34,Business travel,Eco,1194,2,1,1,1,2,2,2,2,4,2,4,2,4,2,0,0,neutral or dissatisfied
+106806,Female,Loyal Customer,51,Personal Travel,Eco,977,2,5,2,3,5,4,5,1,1,2,1,5,1,4,15,19,neutral or dissatisfied
+58836,Female,Loyal Customer,46,Personal Travel,Eco Plus,1005,2,5,2,5,5,5,4,4,4,2,4,5,4,5,1,0,neutral or dissatisfied
+62357,Female,Loyal Customer,65,Business travel,Eco Plus,235,1,1,1,1,2,4,3,1,1,1,1,4,1,1,51,43,neutral or dissatisfied
+72797,Male,Loyal Customer,14,Personal Travel,Eco,1045,2,2,2,2,5,2,1,5,2,3,3,1,2,5,0,0,neutral or dissatisfied
+66258,Male,Loyal Customer,12,Personal Travel,Eco,460,3,3,3,4,3,3,3,3,1,4,2,1,5,3,0,0,neutral or dissatisfied
+25075,Male,Loyal Customer,47,Business travel,Eco,957,3,3,3,3,3,3,3,3,2,1,3,1,4,3,83,73,neutral or dissatisfied
+91783,Female,Loyal Customer,43,Personal Travel,Eco,532,4,5,4,3,5,4,5,3,3,4,3,5,3,3,0,0,neutral or dissatisfied
+121167,Female,Loyal Customer,37,Business travel,Business,3974,4,4,4,4,2,4,4,4,4,4,4,1,4,4,0,0,neutral or dissatisfied
+42630,Female,Loyal Customer,42,Business travel,Business,2629,1,1,1,1,5,4,4,1,1,1,1,3,1,2,0,0,neutral or dissatisfied
+103728,Female,Loyal Customer,30,Personal Travel,Eco,405,2,3,4,3,2,4,2,2,2,2,4,3,3,2,35,49,neutral or dissatisfied
+90451,Male,Loyal Customer,32,Business travel,Eco,240,4,4,4,4,4,4,4,4,1,2,3,3,4,4,0,35,neutral or dissatisfied
+111202,Male,Loyal Customer,32,Business travel,Eco,1546,4,5,5,5,4,4,4,4,4,5,4,3,4,4,0,0,neutral or dissatisfied
+109513,Male,disloyal Customer,47,Business travel,Eco,993,4,5,5,3,5,5,5,5,2,4,3,4,2,5,0,0,neutral or dissatisfied
+107316,Female,Loyal Customer,55,Personal Travel,Eco,307,2,4,2,5,5,4,4,2,2,2,2,5,2,4,11,11,neutral or dissatisfied
+38181,Male,Loyal Customer,9,Personal Travel,Eco,1237,1,4,1,3,2,1,2,2,5,4,4,4,4,2,47,28,neutral or dissatisfied
+89182,Male,Loyal Customer,25,Personal Travel,Eco,2139,2,5,2,3,2,2,2,2,5,2,4,4,5,2,77,57,neutral or dissatisfied
+103333,Female,Loyal Customer,70,Personal Travel,Eco,1371,3,5,3,2,4,4,5,1,1,3,1,3,1,4,3,0,neutral or dissatisfied
+99389,Female,disloyal Customer,35,Business travel,Eco,314,2,4,3,3,2,3,2,2,4,3,3,3,4,2,0,0,neutral or dissatisfied
+89735,Male,Loyal Customer,16,Personal Travel,Eco,1089,2,5,2,1,1,2,1,1,1,2,4,4,1,1,0,0,neutral or dissatisfied
+109614,Female,disloyal Customer,29,Business travel,Business,930,3,3,3,1,3,3,3,3,4,4,5,4,4,3,0,0,neutral or dissatisfied
+431,Male,Loyal Customer,47,Personal Travel,Business,102,1,2,0,3,5,4,4,1,1,0,1,4,1,4,0,0,neutral or dissatisfied
+110159,Female,Loyal Customer,14,Personal Travel,Eco,869,3,1,3,2,2,3,2,2,1,3,2,4,3,2,79,78,neutral or dissatisfied
+126331,Female,Loyal Customer,19,Personal Travel,Eco,507,2,5,2,1,3,2,3,3,3,4,4,3,5,3,62,60,neutral or dissatisfied
+50699,Male,Loyal Customer,67,Personal Travel,Eco,308,2,5,2,4,1,2,1,1,4,2,5,5,4,1,0,0,neutral or dissatisfied
+83629,Female,Loyal Customer,48,Personal Travel,Eco,409,2,4,2,4,2,5,5,1,1,2,1,3,1,5,7,0,neutral or dissatisfied
+105468,Male,disloyal Customer,34,Business travel,Business,495,3,3,3,1,1,3,1,1,3,2,4,5,5,1,20,15,neutral or dissatisfied
+22898,Female,disloyal Customer,24,Business travel,Eco,170,1,2,1,3,2,1,2,2,1,4,3,2,4,2,0,0,neutral or dissatisfied
+76692,Male,Loyal Customer,39,Personal Travel,Eco,547,2,2,2,3,2,2,2,2,4,4,3,2,3,2,0,0,neutral or dissatisfied
+127700,Male,disloyal Customer,29,Business travel,Business,2133,1,2,2,5,2,2,2,2,4,3,4,4,5,2,15,0,neutral or dissatisfied
+108694,Female,Loyal Customer,20,Personal Travel,Eco,577,2,4,2,4,2,2,2,2,4,4,4,5,4,2,0,0,neutral or dissatisfied
+38995,Female,Loyal Customer,39,Business travel,Eco,406,4,5,3,5,4,4,4,4,3,1,2,4,2,4,23,57,neutral or dissatisfied
+89472,Male,disloyal Customer,27,Business travel,Eco Plus,151,3,4,4,4,5,4,5,5,1,2,3,2,3,5,0,0,neutral or dissatisfied
+49834,Male,disloyal Customer,22,Business travel,Eco,209,3,1,3,2,3,3,3,3,4,1,2,2,2,3,0,0,neutral or dissatisfied
+113354,Male,disloyal Customer,25,Business travel,Business,414,3,0,3,4,4,3,4,4,3,4,5,5,5,4,0,0,neutral or dissatisfied
+49332,Female,disloyal Customer,30,Business travel,Eco,250,1,0,1,1,3,1,3,3,1,2,2,1,4,3,0,0,neutral or dissatisfied
+86876,Male,Loyal Customer,21,Business travel,Eco Plus,484,1,2,2,2,1,1,1,1,2,4,2,1,2,1,71,59,neutral or dissatisfied
+51205,Female,disloyal Customer,61,Business travel,Eco Plus,326,3,3,3,4,3,3,3,3,5,5,2,1,3,3,71,77,neutral or dissatisfied
+125551,Female,disloyal Customer,42,Business travel,Eco,226,3,1,3,2,1,3,1,1,4,5,3,2,3,1,0,0,neutral or dissatisfied
+27956,Female,disloyal Customer,36,Business travel,Eco,1770,1,1,1,3,3,1,3,3,2,3,1,1,2,3,0,12,neutral or dissatisfied
+119011,Female,Loyal Customer,39,Personal Travel,Eco,479,1,5,1,3,2,1,1,2,3,4,2,5,5,2,20,24,neutral or dissatisfied
+72902,Female,Loyal Customer,58,Business travel,Business,3780,3,1,1,1,1,3,2,3,3,3,3,1,3,3,0,0,neutral or dissatisfied
+27213,Female,Loyal Customer,24,Personal Travel,Eco Plus,2554,3,4,3,2,1,3,1,1,3,2,3,3,5,1,2,0,neutral or dissatisfied
+34408,Male,Loyal Customer,18,Personal Travel,Eco,612,3,3,3,4,3,3,3,3,1,2,5,2,2,3,0,0,neutral or dissatisfied
+37699,Male,Loyal Customer,28,Personal Travel,Eco,1028,3,4,3,1,5,3,3,5,2,1,4,2,1,5,4,0,neutral or dissatisfied
+48,Female,disloyal Customer,40,Business travel,Business,212,3,3,3,3,5,3,4,5,1,2,3,2,2,5,29,41,neutral or dissatisfied
+28582,Female,disloyal Customer,36,Business travel,Eco,1103,3,3,3,3,2,3,2,2,5,5,3,2,1,2,0,0,neutral or dissatisfied
+97342,Male,Loyal Customer,37,Business travel,Business,347,2,2,2,2,1,4,4,2,2,2,2,1,2,1,0,0,neutral or dissatisfied
+36448,Female,Loyal Customer,13,Personal Travel,Eco,1368,1,4,0,3,2,0,2,2,5,3,5,5,4,2,0,3,neutral or dissatisfied
+69646,Male,disloyal Customer,27,Business travel,Business,569,3,3,3,4,3,3,5,3,4,4,5,5,4,3,0,14,neutral or dissatisfied
+113230,Female,Loyal Customer,47,Business travel,Business,197,2,2,2,2,1,3,4,1,1,1,2,2,1,3,9,0,neutral or dissatisfied
+78358,Female,disloyal Customer,29,Business travel,Eco,1290,3,3,3,3,1,3,1,1,1,5,4,2,3,1,12,14,neutral or dissatisfied
+72292,Female,Loyal Customer,23,Personal Travel,Eco,919,3,2,3,3,3,3,3,3,3,3,4,4,3,3,112,95,neutral or dissatisfied
+110026,Female,Loyal Customer,23,Personal Travel,Eco,1142,2,4,2,5,1,2,1,1,4,3,4,4,5,1,0,0,neutral or dissatisfied
+6389,Female,disloyal Customer,26,Business travel,Eco,296,1,2,1,3,3,1,3,3,2,4,3,3,4,3,0,0,neutral or dissatisfied
+125705,Male,Loyal Customer,62,Personal Travel,Eco,759,2,4,2,2,1,2,1,1,4,2,5,3,4,1,75,63,neutral or dissatisfied
+19824,Male,disloyal Customer,25,Business travel,Eco,654,2,2,2,3,5,2,5,5,3,2,4,3,4,5,0,0,neutral or dissatisfied
+112463,Male,Loyal Customer,46,Business travel,Eco,462,3,3,3,3,3,3,3,3,5,3,4,3,1,3,168,162,neutral or dissatisfied
+96252,Female,Loyal Customer,10,Personal Travel,Eco,546,3,3,3,3,3,3,3,3,2,3,3,3,3,3,0,0,neutral or dissatisfied
+70637,Female,Loyal Customer,34,Business travel,Eco,946,4,3,3,3,4,4,4,4,4,5,3,2,4,4,12,0,neutral or dissatisfied
+110371,Male,Loyal Customer,54,Business travel,Eco,787,2,4,4,4,2,2,2,2,2,5,3,2,4,2,2,7,neutral or dissatisfied
+2592,Female,Loyal Customer,24,Personal Travel,Eco,227,2,4,0,2,1,0,1,1,3,3,4,3,4,1,0,0,neutral or dissatisfied
+40523,Female,Loyal Customer,34,Personal Travel,Eco Plus,150,4,4,4,1,4,4,4,4,5,5,5,3,4,4,0,0,neutral or dissatisfied
+45519,Male,Loyal Customer,45,Business travel,Eco,689,3,1,1,1,3,3,3,3,3,4,3,2,4,3,31,29,neutral or dissatisfied
+82518,Female,Loyal Customer,48,Business travel,Eco,1749,2,4,5,4,3,2,3,1,1,2,1,1,1,2,10,8,neutral or dissatisfied
+29132,Female,Loyal Customer,24,Personal Travel,Eco,605,2,4,2,4,2,2,5,2,5,4,5,3,5,2,0,0,neutral or dissatisfied
+49873,Male,disloyal Customer,25,Business travel,Eco,78,2,0,2,3,5,2,5,5,4,4,3,4,4,5,12,4,neutral or dissatisfied
+27528,Male,Loyal Customer,43,Personal Travel,Eco,978,3,5,3,3,2,3,3,2,4,2,4,5,4,2,0,0,neutral or dissatisfied
+48218,Female,Loyal Customer,69,Personal Travel,Eco,391,1,5,5,2,3,4,4,1,1,5,1,3,1,3,56,46,neutral or dissatisfied
+16520,Female,Loyal Customer,60,Business travel,Business,2520,1,3,3,3,2,4,4,2,2,2,1,3,2,4,0,0,neutral or dissatisfied
+85907,Female,disloyal Customer,12,Business travel,Eco,761,3,3,3,3,3,3,3,3,2,4,4,2,4,3,50,59,neutral or dissatisfied
+96878,Female,Loyal Customer,44,Personal Travel,Eco,849,2,4,2,1,5,5,4,1,1,2,1,4,1,5,45,44,neutral or dissatisfied
+64886,Female,Loyal Customer,53,Business travel,Eco,190,1,1,4,1,2,4,4,1,1,1,1,1,1,1,0,0,neutral or dissatisfied
+92285,Female,Loyal Customer,36,Personal Travel,Eco,2036,4,4,4,2,3,4,3,3,3,4,5,3,5,3,0,0,neutral or dissatisfied
+116976,Female,disloyal Customer,22,Business travel,Eco,646,3,0,3,3,4,3,4,4,5,4,4,4,5,4,0,0,neutral or dissatisfied
+88882,Male,disloyal Customer,25,Business travel,Business,859,1,4,1,1,5,1,5,5,4,4,5,5,5,5,0,0,neutral or dissatisfied
+100028,Male,disloyal Customer,36,Business travel,Business,289,1,1,1,3,5,1,3,5,4,5,5,4,5,5,1,0,neutral or dissatisfied
+125055,Female,Loyal Customer,50,Business travel,Eco Plus,2300,1,5,5,5,1,1,1,1,4,2,3,1,4,1,5,69,neutral or dissatisfied
+107864,Male,Loyal Customer,69,Business travel,Business,2262,3,5,5,5,2,4,3,3,3,3,3,1,3,1,0,0,neutral or dissatisfied
+104192,Female,Loyal Customer,54,Business travel,Eco Plus,349,1,5,5,5,2,1,1,1,1,1,1,2,1,1,0,19,neutral or dissatisfied
+116058,Female,Loyal Customer,14,Personal Travel,Eco,404,2,2,1,4,4,1,4,4,3,5,3,1,3,4,1,2,neutral or dissatisfied
+25714,Male,disloyal Customer,25,Business travel,Eco,447,3,0,3,1,5,3,4,5,3,3,3,2,4,5,21,23,neutral or dissatisfied
+73448,Female,Loyal Customer,39,Personal Travel,Eco,1197,1,5,1,3,4,1,3,4,4,2,5,4,4,4,0,11,neutral or dissatisfied
+66279,Female,disloyal Customer,36,Business travel,Business,460,3,3,3,2,3,3,3,3,5,3,4,5,5,3,0,0,neutral or dissatisfied
+65839,Female,Loyal Customer,27,Business travel,Business,1389,2,5,5,5,2,2,2,2,2,2,4,2,3,2,8,0,neutral or dissatisfied
+27930,Female,disloyal Customer,25,Business travel,Business,1770,3,5,3,2,1,3,1,1,4,2,3,5,4,1,0,0,neutral or dissatisfied
+52362,Male,Loyal Customer,66,Personal Travel,Eco,493,2,4,2,2,1,2,1,1,4,3,5,5,5,1,120,116,neutral or dissatisfied
+43422,Male,Loyal Customer,32,Personal Travel,Eco Plus,358,2,5,2,1,5,2,5,5,5,5,5,3,4,5,0,0,neutral or dissatisfied
+55839,Male,disloyal Customer,36,Business travel,Eco,1016,3,3,3,2,2,3,2,2,4,5,3,4,4,2,0,0,neutral or dissatisfied
+70205,Female,Loyal Customer,13,Personal Travel,Eco,403,2,3,2,2,1,2,1,1,5,2,1,2,5,1,0,4,neutral or dissatisfied
+95330,Female,Loyal Customer,35,Personal Travel,Eco,239,1,5,0,3,3,0,3,3,4,5,4,5,4,3,14,8,neutral or dissatisfied
+47829,Female,disloyal Customer,25,Business travel,Eco,817,2,2,2,4,5,2,3,5,2,4,4,3,4,5,0,0,neutral or dissatisfied
+47736,Female,Loyal Customer,52,Personal Travel,Business,817,4,0,4,4,2,2,3,3,3,4,3,4,3,3,0,0,neutral or dissatisfied
+7164,Female,Loyal Customer,36,Business travel,Business,2988,2,2,2,2,2,4,4,3,3,3,2,2,3,2,0,16,neutral or dissatisfied
+53728,Male,Loyal Customer,49,Personal Travel,Eco,1208,2,3,2,3,1,2,2,1,2,2,4,3,4,1,78,61,neutral or dissatisfied
+27678,Female,disloyal Customer,13,Business travel,Eco,1107,2,2,2,3,1,2,1,1,1,1,4,1,3,1,13,7,neutral or dissatisfied
+91316,Male,disloyal Customer,36,Business travel,Business,404,4,5,5,5,2,5,2,2,3,3,4,5,4,2,0,0,neutral or dissatisfied
+99496,Male,Loyal Customer,47,Personal Travel,Eco,283,4,4,4,4,3,4,3,3,2,3,3,1,4,3,0,13,neutral or dissatisfied
+73747,Female,Loyal Customer,10,Personal Travel,Eco,204,4,1,4,4,2,4,2,2,2,1,3,2,3,2,0,13,neutral or dissatisfied
+72156,Female,Loyal Customer,29,Personal Travel,Eco,731,3,3,3,4,5,3,5,5,5,1,5,4,2,5,0,2,neutral or dissatisfied
+68593,Female,Loyal Customer,32,Business travel,Eco Plus,1616,3,2,2,2,3,3,3,3,2,3,1,2,3,3,1,0,neutral or dissatisfied
+126659,Male,Loyal Customer,33,Personal Travel,Eco,602,4,3,4,3,4,4,4,4,3,5,4,2,4,4,2,0,neutral or dissatisfied
+57408,Female,disloyal Customer,70,Business travel,Business,455,2,2,2,1,2,2,4,2,4,3,4,3,4,2,0,0,neutral or dissatisfied
+14354,Female,disloyal Customer,23,Business travel,Eco Plus,429,4,5,4,4,2,4,2,2,3,5,3,4,1,2,0,0,neutral or dissatisfied
+66893,Male,disloyal Customer,25,Business travel,Eco,1119,3,3,3,4,2,3,5,2,2,2,4,2,4,2,0,0,neutral or dissatisfied
+52164,Female,disloyal Customer,58,Business travel,Eco,261,2,0,2,1,4,2,4,4,2,5,1,4,4,4,0,0,neutral or dissatisfied
+115282,Female,Loyal Customer,43,Business travel,Business,362,4,4,4,4,4,4,3,4,4,3,4,3,4,3,47,45,neutral or dissatisfied
+57702,Female,Loyal Customer,65,Personal Travel,Eco,867,3,4,3,1,3,4,4,4,4,3,2,3,4,4,9,1,neutral or dissatisfied
+11227,Female,disloyal Customer,31,Personal Travel,Eco,429,3,4,3,3,5,3,5,5,3,1,3,4,3,5,69,60,neutral or dissatisfied
+107698,Male,disloyal Customer,27,Business travel,Eco,251,1,2,1,3,1,1,1,1,3,3,3,4,2,1,0,0,neutral or dissatisfied
+118191,Female,disloyal Customer,18,Business travel,Eco,1444,3,3,3,3,1,3,1,1,4,4,3,2,4,1,47,35,neutral or dissatisfied
+33166,Male,Loyal Customer,57,Personal Travel,Eco,216,3,0,3,4,3,3,3,3,3,3,5,3,4,3,60,63,neutral or dissatisfied
+17219,Male,Loyal Customer,54,Business travel,Business,2355,4,4,4,4,3,2,3,4,4,4,4,2,4,4,0,0,neutral or dissatisfied
+75203,Female,Loyal Customer,44,Business travel,Business,1744,1,2,2,2,5,1,1,1,1,1,1,1,1,2,0,0,neutral or dissatisfied
+34082,Female,Loyal Customer,62,Personal Travel,Eco Plus,1674,1,4,1,3,1,3,5,1,1,1,1,1,1,1,0,0,neutral or dissatisfied
+45666,Female,Loyal Customer,59,Personal Travel,Eco Plus,113,2,5,2,3,1,1,1,2,2,2,3,5,2,5,4,0,neutral or dissatisfied
+107181,Male,Loyal Customer,29,Business travel,Business,3628,1,2,2,2,1,2,1,1,1,2,4,1,3,1,18,7,neutral or dissatisfied
+44131,Female,Loyal Customer,35,Business travel,Business,3083,1,5,5,5,1,3,3,5,5,4,1,2,5,2,38,16,neutral or dissatisfied
+19409,Female,Loyal Customer,69,Personal Travel,Business,645,3,5,2,2,2,4,3,2,2,2,2,3,2,2,69,46,neutral or dissatisfied
+80350,Male,Loyal Customer,56,Personal Travel,Business,422,2,2,2,3,2,4,4,5,5,2,5,4,5,3,0,0,neutral or dissatisfied
+61480,Female,Loyal Customer,25,Business travel,Business,2419,1,2,2,2,1,1,1,1,1,3,2,1,3,1,0,5,neutral or dissatisfied
+61462,Female,Loyal Customer,24,Business travel,Business,2419,1,5,5,5,1,1,1,1,3,1,2,2,4,1,13,0,neutral or dissatisfied
+91582,Male,Loyal Customer,40,Personal Travel,Eco,1123,2,5,2,2,2,2,2,3,3,4,4,2,4,2,115,137,neutral or dissatisfied
+124586,Male,Loyal Customer,55,Business travel,Business,500,1,5,5,5,1,2,3,1,1,1,1,4,1,4,0,27,neutral or dissatisfied
+71446,Female,disloyal Customer,39,Business travel,Business,867,4,5,5,4,2,5,2,2,5,3,4,4,4,2,13,10,neutral or dissatisfied
+69284,Female,Loyal Customer,66,Personal Travel,Eco,733,1,4,1,3,4,3,4,3,3,1,3,1,3,1,0,0,neutral or dissatisfied
+92427,Female,disloyal Customer,42,Business travel,Business,1947,3,3,3,3,2,3,2,2,3,4,5,5,5,2,5,0,neutral or dissatisfied
+38369,Female,Loyal Customer,18,Personal Travel,Eco,1050,3,5,4,1,3,4,3,3,5,3,4,4,5,3,0,36,neutral or dissatisfied
+101718,Male,Loyal Customer,34,Personal Travel,Eco,986,1,1,1,4,3,1,3,3,2,3,3,1,3,3,16,10,neutral or dissatisfied
+4849,Male,Loyal Customer,29,Business travel,Business,3198,1,3,3,3,1,1,1,1,4,5,4,1,3,1,0,0,neutral or dissatisfied
+723,Female,disloyal Customer,50,Business travel,Business,140,3,3,3,4,5,3,5,5,3,2,4,4,5,5,0,0,neutral or dissatisfied
+43061,Female,Loyal Customer,16,Business travel,Eco,259,1,3,3,3,1,2,2,1,1,5,4,3,3,1,5,0,neutral or dissatisfied
+100050,Male,Loyal Customer,23,Personal Travel,Eco,220,2,3,2,2,1,2,1,1,4,5,5,5,5,1,9,0,neutral or dissatisfied
+91670,Female,Loyal Customer,46,Personal Travel,Eco Plus,1312,1,5,1,3,5,5,4,3,3,1,3,3,3,3,11,4,neutral or dissatisfied
+65142,Male,Loyal Customer,33,Personal Travel,Eco,190,2,5,2,3,2,2,2,2,4,3,5,3,5,2,0,0,neutral or dissatisfied
+74499,Female,disloyal Customer,26,Business travel,Eco,1313,2,3,3,3,4,2,1,4,3,2,3,4,4,4,0,0,neutral or dissatisfied
+125693,Male,Loyal Customer,38,Business travel,Business,3790,3,3,5,3,5,4,4,3,3,3,3,2,3,1,25,19,neutral or dissatisfied
+45072,Male,Loyal Customer,45,Personal Travel,Eco,342,3,3,3,3,4,3,4,4,5,3,2,1,1,4,39,19,neutral or dissatisfied
+5825,Female,Loyal Customer,69,Personal Travel,Eco,177,4,5,4,3,4,4,5,2,2,4,2,3,2,5,0,0,neutral or dissatisfied
+62209,Female,Loyal Customer,32,Personal Travel,Eco,2565,2,4,2,4,5,2,5,5,2,4,3,3,4,5,1,0,neutral or dissatisfied
+8406,Male,disloyal Customer,39,Business travel,Business,862,4,5,5,3,5,1,1,1,3,4,4,1,1,1,171,167,neutral or dissatisfied
+617,Female,Loyal Customer,54,Business travel,Business,1586,1,1,1,1,2,3,3,2,2,2,1,2,2,3,10,19,neutral or dissatisfied
+72085,Male,Loyal Customer,55,Personal Travel,Eco,2486,3,2,2,4,5,2,5,5,4,5,4,3,3,5,0,0,neutral or dissatisfied
+103032,Female,disloyal Customer,37,Business travel,Business,460,2,2,2,3,2,2,2,2,3,3,4,5,4,2,0,0,neutral or dissatisfied
+84510,Female,disloyal Customer,28,Business travel,Business,2556,3,3,3,1,2,3,4,2,4,2,3,4,5,2,0,0,neutral or dissatisfied
+52281,Male,disloyal Customer,71,Business travel,Eco,425,4,0,4,5,2,4,2,2,2,3,3,2,3,2,0,0,neutral or dissatisfied
+113987,Male,Loyal Customer,39,Business travel,Eco,1728,1,1,1,1,1,1,1,1,2,3,2,2,2,1,0,0,neutral or dissatisfied
+50602,Male,Loyal Customer,54,Personal Travel,Eco,78,1,4,0,5,5,0,5,5,3,5,5,3,5,5,0,0,neutral or dissatisfied
+39010,Male,Loyal Customer,42,Business travel,Eco,113,2,3,3,3,3,2,3,3,4,3,3,4,3,3,93,121,neutral or dissatisfied
+20603,Male,Loyal Customer,42,Business travel,Eco Plus,133,1,5,5,5,1,1,1,1,1,3,4,2,4,1,42,44,neutral or dissatisfied
+4841,Male,Loyal Customer,79,Business travel,Business,408,2,2,2,2,5,3,3,2,2,2,2,4,2,1,0,8,neutral or dissatisfied
+94808,Male,Loyal Customer,33,Business travel,Business,2076,1,0,0,3,4,0,4,4,2,3,3,2,4,4,0,0,neutral or dissatisfied
+18302,Female,Loyal Customer,43,Personal Travel,Business,1024,3,5,3,2,2,3,4,2,2,3,2,4,2,2,0,21,neutral or dissatisfied
+88999,Male,Loyal Customer,61,Personal Travel,Eco Plus,1199,2,5,2,1,2,2,2,2,3,4,1,1,2,2,4,31,neutral or dissatisfied
+101390,Male,Loyal Customer,43,Business travel,Business,486,3,4,4,4,3,3,4,3,3,3,3,2,3,2,60,57,neutral or dissatisfied
+51047,Male,Loyal Customer,29,Personal Travel,Eco,363,3,1,3,4,1,3,5,1,1,5,4,1,3,1,2,14,neutral or dissatisfied
+62582,Female,Loyal Customer,29,Business travel,Eco,1846,2,2,2,2,2,2,2,2,3,3,4,3,3,2,16,6,neutral or dissatisfied
+13442,Female,disloyal Customer,38,Business travel,Eco,491,2,4,1,4,3,1,3,3,1,3,3,3,3,3,17,21,neutral or dissatisfied
+35472,Male,Loyal Customer,51,Personal Travel,Eco,1069,2,5,2,2,3,2,3,3,5,2,4,5,5,3,62,51,neutral or dissatisfied
+84385,Male,disloyal Customer,36,Business travel,Eco,591,1,0,1,4,1,1,1,1,4,2,4,4,3,1,7,1,neutral or dissatisfied
+75903,Male,disloyal Customer,20,Business travel,Eco,203,3,2,3,4,4,3,4,4,3,2,4,3,4,4,0,0,neutral or dissatisfied
+72334,Male,disloyal Customer,22,Business travel,Eco,1017,2,2,2,2,4,2,4,4,3,2,4,5,4,4,12,10,neutral or dissatisfied
+117792,Female,Loyal Customer,42,Business travel,Business,328,5,2,2,2,1,3,4,5,5,4,5,2,5,1,0,0,neutral or dissatisfied
+80707,Male,Loyal Customer,33,Personal Travel,Eco,748,2,4,2,5,1,2,5,1,3,4,4,3,4,1,0,0,neutral or dissatisfied
+115431,Male,disloyal Customer,30,Business travel,Eco,373,1,2,1,3,1,1,1,1,1,3,4,4,3,1,0,0,neutral or dissatisfied
+127269,Female,disloyal Customer,38,Business travel,Eco,707,1,1,1,2,3,1,3,3,5,1,1,3,1,3,0,0,neutral or dissatisfied
+34884,Male,Loyal Customer,33,Personal Travel,Eco Plus,2248,1,4,1,5,2,1,2,2,4,4,4,5,4,2,23,21,neutral or dissatisfied
+37404,Female,disloyal Customer,35,Business travel,Eco,944,2,2,2,3,1,2,1,1,3,2,4,3,5,1,8,0,neutral or dissatisfied
+71348,Female,Loyal Customer,28,Personal Travel,Eco,1514,1,4,1,2,1,1,1,1,4,2,5,3,4,1,0,0,neutral or dissatisfied
+48330,Male,disloyal Customer,28,Business travel,Eco,522,3,0,3,2,4,3,4,4,5,4,4,2,4,4,2,0,neutral or dissatisfied
+17682,Male,disloyal Customer,43,Business travel,Eco,1039,1,1,1,4,4,1,4,4,3,2,4,2,3,4,33,0,neutral or dissatisfied
+111429,Male,Loyal Customer,51,Personal Travel,Eco,896,3,1,3,2,4,3,4,4,2,1,2,1,3,4,0,0,neutral or dissatisfied
+119559,Female,Loyal Customer,68,Personal Travel,Eco,759,2,5,2,4,2,5,4,3,3,2,3,5,3,4,0,0,neutral or dissatisfied
+29562,Male,disloyal Customer,27,Business travel,Eco,1464,4,4,4,4,5,4,5,5,5,2,3,2,3,5,12,12,neutral or dissatisfied
+90427,Female,disloyal Customer,26,Business travel,Business,515,4,5,4,3,2,4,3,2,5,4,4,5,4,2,25,40,neutral or dissatisfied
+127151,Male,Loyal Customer,62,Personal Travel,Eco,621,2,4,2,4,5,2,1,5,3,4,5,5,4,5,0,0,neutral or dissatisfied
+37613,Male,Loyal Customer,27,Personal Travel,Eco,944,2,3,2,3,2,2,2,2,1,4,3,2,3,2,29,17,neutral or dissatisfied
+100171,Male,Loyal Customer,27,Personal Travel,Eco,725,3,5,3,3,4,3,4,4,4,4,3,5,4,4,10,40,neutral or dissatisfied
+121608,Male,Loyal Customer,49,Personal Travel,Eco,912,3,4,3,3,2,3,2,2,3,3,5,3,4,2,23,17,neutral or dissatisfied
+125999,Male,Loyal Customer,52,Personal Travel,Business,600,3,0,3,3,4,5,3,1,1,3,1,3,1,3,0,0,neutral or dissatisfied
+108159,Female,Loyal Customer,54,Personal Travel,Eco,1166,1,1,0,2,5,2,3,3,3,0,3,1,3,2,0,1,neutral or dissatisfied
+8204,Male,Loyal Customer,48,Business travel,Eco,402,3,3,3,3,2,3,2,2,1,5,4,4,3,2,0,6,neutral or dissatisfied
+64995,Female,disloyal Customer,26,Business travel,Eco,551,3,4,3,5,2,3,2,2,4,1,2,5,5,2,0,0,neutral or dissatisfied
+77251,Male,disloyal Customer,30,Business travel,Eco,1590,3,3,3,4,1,3,1,1,4,3,1,1,1,1,5,0,neutral or dissatisfied
+77110,Female,disloyal Customer,44,Business travel,Eco,1295,3,3,3,3,4,3,4,4,4,2,4,4,4,4,0,0,neutral or dissatisfied
+88700,Female,Loyal Customer,44,Personal Travel,Eco,646,2,1,3,3,4,4,3,3,3,3,3,2,3,1,0,0,neutral or dissatisfied
+39332,Female,Loyal Customer,34,Personal Travel,Eco Plus,67,1,4,1,1,4,1,4,4,4,2,4,4,5,4,18,20,neutral or dissatisfied
+96850,Female,Loyal Customer,43,Business travel,Eco,781,3,5,5,5,5,2,3,3,3,3,3,1,3,1,10,4,neutral or dissatisfied
+82698,Male,Loyal Customer,33,Business travel,Business,632,1,3,2,3,1,1,1,1,1,1,3,1,2,1,0,0,neutral or dissatisfied
+10914,Male,Loyal Customer,56,Business travel,Business,429,2,4,4,4,2,4,4,2,2,2,2,4,2,3,1,0,neutral or dissatisfied
+87508,Male,Loyal Customer,51,Personal Travel,Eco,321,3,3,3,1,3,3,3,3,3,5,2,3,2,3,0,0,neutral or dissatisfied
+101544,Male,Loyal Customer,66,Personal Travel,Eco,345,4,3,4,4,2,4,2,2,1,2,3,4,4,2,0,0,neutral or dissatisfied
+11642,Female,Loyal Customer,22,Personal Travel,Business,925,2,5,2,4,1,2,1,1,5,3,4,2,5,1,0,3,neutral or dissatisfied
+30673,Male,disloyal Customer,50,Business travel,Business,280,2,2,2,4,4,2,4,4,1,3,3,3,3,4,59,73,neutral or dissatisfied
+34294,Female,Loyal Customer,57,Personal Travel,Eco,496,2,5,5,3,2,4,4,1,1,5,4,4,1,3,0,0,neutral or dissatisfied
+5103,Male,Loyal Customer,28,Personal Travel,Eco,223,3,5,3,4,4,3,4,4,2,3,1,4,1,4,8,2,neutral or dissatisfied
+73124,Female,Loyal Customer,41,Personal Travel,Eco,2174,3,3,3,3,1,3,1,1,4,1,4,1,4,1,0,0,neutral or dissatisfied
+90912,Male,Loyal Customer,28,Business travel,Business,3902,2,2,2,2,2,2,2,2,3,3,4,3,4,2,2,6,neutral or dissatisfied
+85487,Female,Loyal Customer,39,Personal Travel,Eco,332,3,3,3,4,3,3,3,3,2,4,3,1,3,3,0,0,neutral or dissatisfied
+20364,Male,Loyal Customer,31,Personal Travel,Eco,265,3,5,3,4,4,3,4,4,3,2,5,4,2,4,0,0,neutral or dissatisfied
+109674,Male,Loyal Customer,9,Personal Travel,Eco,802,1,5,1,1,5,1,5,5,1,2,4,4,2,5,16,1,neutral or dissatisfied
+18291,Male,Loyal Customer,41,Business travel,Eco,640,1,4,4,4,1,1,1,1,1,3,4,2,4,1,55,56,neutral or dissatisfied
+8804,Male,disloyal Customer,26,Business travel,Eco,552,4,1,4,3,3,4,2,3,3,5,4,3,4,3,0,0,neutral or dissatisfied
+87697,Male,Loyal Customer,35,Personal Travel,Eco,606,2,5,2,2,3,2,3,3,3,2,4,4,4,3,39,48,neutral or dissatisfied
+101918,Female,disloyal Customer,38,Business travel,Business,1984,2,2,2,2,3,2,3,3,5,4,4,3,5,3,0,0,neutral or dissatisfied
+106218,Female,Loyal Customer,62,Business travel,Business,471,2,3,2,3,5,4,4,2,2,2,2,3,2,4,7,0,neutral or dissatisfied
+101053,Male,Loyal Customer,37,Business travel,Business,368,3,4,4,4,4,4,4,3,3,3,3,4,3,2,44,36,neutral or dissatisfied
+101269,Male,Loyal Customer,42,Personal Travel,Eco,2176,1,3,1,1,1,1,1,1,4,4,3,2,5,1,70,42,neutral or dissatisfied
+3533,Female,Loyal Customer,46,Personal Travel,Eco,557,3,4,3,5,4,4,5,4,4,3,4,4,4,5,0,10,neutral or dissatisfied
+29176,Female,disloyal Customer,29,Business travel,Eco Plus,1050,1,1,1,3,4,1,4,4,5,1,5,2,4,4,0,0,neutral or dissatisfied
+11614,Male,Loyal Customer,60,Personal Travel,Eco,657,3,5,3,4,1,3,1,1,3,2,5,3,2,1,0,0,neutral or dissatisfied
+25862,Male,Loyal Customer,58,Personal Travel,Eco,692,3,4,3,4,4,3,4,4,4,4,3,1,4,4,1,0,neutral or dissatisfied
+30559,Male,Loyal Customer,38,Personal Travel,Business,628,1,4,1,4,3,4,5,1,1,1,1,4,1,5,0,1,neutral or dissatisfied
+123170,Male,disloyal Customer,17,Business travel,Eco,631,3,3,3,3,4,3,4,4,1,1,4,3,3,4,0,0,neutral or dissatisfied
+127274,Female,Loyal Customer,26,Personal Travel,Eco,1020,3,5,3,5,4,3,4,4,2,2,1,1,2,4,0,8,neutral or dissatisfied
+32123,Male,disloyal Customer,24,Business travel,Eco,102,1,5,1,4,5,1,5,5,1,4,4,1,4,5,0,0,neutral or dissatisfied
+33877,Male,Loyal Customer,66,Business travel,Business,994,1,0,0,3,3,3,4,1,1,0,1,2,1,4,0,0,neutral or dissatisfied
+46692,Female,Loyal Customer,22,Personal Travel,Eco,125,3,1,3,3,4,3,4,4,4,1,3,1,4,4,87,101,neutral or dissatisfied
+14329,Male,Loyal Customer,20,Personal Travel,Eco,429,3,3,3,2,4,3,4,4,4,1,3,2,2,4,0,0,neutral or dissatisfied
+79898,Male,Loyal Customer,44,Business travel,Eco,944,3,3,3,3,3,3,3,3,2,4,3,2,4,3,37,33,neutral or dissatisfied
+81114,Male,Loyal Customer,46,Business travel,Eco,991,2,1,1,1,2,2,2,2,4,1,4,1,3,2,0,0,neutral or dissatisfied
+64119,Male,Loyal Customer,38,Business travel,Eco,2288,4,4,4,4,3,4,4,3,5,3,4,4,2,4,0,0,neutral or dissatisfied
+51641,Male,Loyal Customer,60,Business travel,Business,370,2,3,3,3,1,4,3,2,2,2,2,2,2,3,6,0,neutral or dissatisfied
+47222,Female,Loyal Customer,38,Personal Travel,Eco,620,2,3,2,1,1,2,1,1,5,2,3,5,5,1,0,0,neutral or dissatisfied
+55188,Female,disloyal Customer,60,Business travel,Business,1346,3,3,3,1,1,3,1,1,5,5,5,4,5,1,0,0,neutral or dissatisfied
+78820,Female,Loyal Customer,21,Personal Travel,Eco,528,3,3,3,4,4,3,4,4,3,1,3,3,4,4,0,0,neutral or dissatisfied
+123177,Female,Loyal Customer,39,Business travel,Eco,328,4,2,2,2,4,4,4,4,3,1,3,2,3,4,0,0,neutral or dissatisfied
+31531,Female,Loyal Customer,60,Personal Travel,Eco,853,3,3,2,4,4,4,4,2,2,2,2,1,2,3,106,115,neutral or dissatisfied
+91045,Female,Loyal Customer,28,Personal Travel,Eco,594,2,5,2,1,3,2,3,3,2,2,3,4,3,3,38,39,neutral or dissatisfied
+81055,Male,Loyal Customer,43,Personal Travel,Eco,1399,2,4,2,3,2,2,2,2,5,2,5,5,5,2,40,32,neutral or dissatisfied
+16318,Male,Loyal Customer,59,Business travel,Business,3986,2,5,5,5,4,3,4,2,2,2,2,4,2,1,0,14,neutral or dissatisfied
+3858,Male,Loyal Customer,7,Personal Travel,Eco Plus,650,2,3,2,3,1,2,1,1,2,4,3,2,4,1,0,0,neutral or dissatisfied
+110180,Female,Loyal Customer,43,Personal Travel,Eco,1072,3,5,3,3,4,5,5,3,3,3,3,3,3,3,63,64,neutral or dissatisfied
+70439,Male,Loyal Customer,33,Business travel,Eco,187,3,4,4,4,3,2,3,3,2,4,2,2,2,3,6,0,neutral or dissatisfied
+16039,Female,disloyal Customer,47,Business travel,Eco Plus,780,2,2,2,3,4,2,4,4,4,2,2,5,3,4,3,4,neutral or dissatisfied
+124074,Female,Loyal Customer,53,Personal Travel,Eco Plus,2153,3,4,3,3,4,3,4,4,4,3,4,5,4,5,0,6,neutral or dissatisfied
+11248,Male,Loyal Customer,51,Personal Travel,Eco,295,2,5,2,2,1,2,1,1,3,3,4,3,5,1,0,0,neutral or dissatisfied
+92716,Male,disloyal Customer,25,Business travel,Eco,1276,1,1,1,4,5,1,5,5,4,4,5,5,4,5,0,0,neutral or dissatisfied
+76710,Female,disloyal Customer,21,Business travel,Eco,547,3,5,3,3,2,3,2,2,4,5,4,5,5,2,0,4,neutral or dissatisfied
+37170,Male,Loyal Customer,12,Personal Travel,Eco,1046,2,5,2,2,5,2,5,5,4,5,4,5,4,5,37,24,neutral or dissatisfied
+28325,Female,Loyal Customer,20,Business travel,Business,867,1,2,2,2,1,2,1,1,1,1,4,1,3,1,0,0,neutral or dissatisfied
+26268,Male,disloyal Customer,20,Business travel,Eco,859,2,2,2,4,5,2,5,5,1,3,3,4,3,5,0,10,neutral or dissatisfied
+32624,Female,Loyal Customer,70,Business travel,Eco,101,2,1,1,1,2,2,2,2,2,2,2,1,2,3,0,0,neutral or dissatisfied
+93142,Female,Loyal Customer,42,Business travel,Business,2176,1,4,4,4,1,4,3,1,1,1,1,2,1,3,0,7,neutral or dissatisfied
+52541,Male,disloyal Customer,20,Business travel,Eco,119,2,0,2,1,3,2,3,3,3,5,3,5,2,3,0,0,neutral or dissatisfied
+75291,Male,disloyal Customer,39,Business travel,Eco Plus,1846,2,2,2,3,3,2,3,3,4,5,2,4,3,3,6,0,neutral or dissatisfied
+22040,Female,Loyal Customer,15,Personal Travel,Eco Plus,448,3,5,1,3,1,1,1,2,2,4,3,1,1,1,178,163,neutral or dissatisfied
+921,Male,Loyal Customer,55,Business travel,Business,1568,2,5,5,5,3,4,4,2,2,2,2,1,2,1,0,0,neutral or dissatisfied
+17226,Male,disloyal Customer,26,Business travel,Eco,872,1,1,1,3,4,1,1,4,3,3,2,5,3,4,55,30,neutral or dissatisfied
+116782,Male,Loyal Customer,13,Personal Travel,Eco Plus,296,2,4,2,2,5,2,5,5,4,4,3,5,4,5,13,5,neutral or dissatisfied
+51589,Female,Loyal Customer,21,Business travel,Business,370,1,5,5,5,1,1,1,1,3,1,2,4,3,1,7,8,neutral or dissatisfied
+98628,Male,Loyal Customer,53,Business travel,Eco,834,1,4,4,4,1,1,1,1,1,1,3,4,4,1,28,8,neutral or dissatisfied
+92260,Female,Loyal Customer,9,Personal Travel,Eco,1670,1,3,1,3,1,1,1,1,2,3,4,2,4,1,118,103,neutral or dissatisfied
+57989,Male,disloyal Customer,47,Business travel,Business,844,1,1,1,5,1,1,1,1,4,4,5,4,5,1,0,0,neutral or dissatisfied
+52970,Female,Loyal Customer,16,Personal Travel,Eco,2306,2,4,1,1,4,1,4,4,4,5,5,4,4,4,0,0,neutral or dissatisfied
+13843,Female,Loyal Customer,47,Personal Travel,Eco,628,3,4,3,5,2,5,4,4,4,3,1,3,4,5,0,0,neutral or dissatisfied
+57810,Male,disloyal Customer,31,Business travel,Eco Plus,1235,2,2,2,3,5,2,5,5,1,4,3,4,3,5,55,21,neutral or dissatisfied
+113675,Female,Loyal Customer,43,Personal Travel,Eco,258,4,2,4,3,4,3,4,1,1,4,1,1,1,1,6,5,neutral or dissatisfied
+86421,Male,Loyal Customer,26,Business travel,Business,762,3,5,5,5,3,3,3,3,4,5,2,2,2,3,0,7,neutral or dissatisfied
+62073,Female,Loyal Customer,61,Personal Travel,Eco,2475,2,5,2,3,4,4,5,1,1,2,1,3,1,4,1,0,neutral or dissatisfied
+17288,Female,Loyal Customer,38,Business travel,Eco,403,3,5,5,5,3,3,3,3,1,4,4,1,4,3,0,0,neutral or dissatisfied
+22182,Female,Loyal Customer,48,Business travel,Business,3130,3,1,1,1,1,4,3,3,3,3,3,1,3,1,5,15,neutral or dissatisfied
+92791,Male,disloyal Customer,33,Business travel,Eco,1423,2,2,2,3,4,2,5,4,1,2,2,2,4,4,0,0,neutral or dissatisfied
+116383,Male,Loyal Customer,23,Personal Travel,Eco,325,1,2,1,4,2,1,2,2,1,2,3,3,3,2,34,18,neutral or dissatisfied
+47300,Female,Loyal Customer,35,Business travel,Eco,588,1,5,5,5,1,1,1,1,1,2,4,4,3,1,0,0,neutral or dissatisfied
+58599,Male,Loyal Customer,36,Personal Travel,Eco,334,3,1,3,3,5,3,5,5,2,1,3,2,4,5,61,35,neutral or dissatisfied
+47252,Female,disloyal Customer,25,Business travel,Business,588,2,4,2,3,1,2,1,1,4,5,5,4,4,1,0,2,neutral or dissatisfied
+4163,Male,Loyal Customer,17,Personal Travel,Eco,427,2,3,2,4,2,2,2,2,3,3,3,2,4,2,1,0,neutral or dissatisfied
+120695,Male,Loyal Customer,31,Personal Travel,Eco,280,2,4,3,4,1,3,1,1,5,2,4,3,5,1,0,0,neutral or dissatisfied
+5219,Female,Loyal Customer,33,Business travel,Business,190,1,4,4,4,5,4,4,2,2,2,1,2,2,2,0,0,neutral or dissatisfied
+70044,Female,Loyal Customer,41,Personal Travel,Eco,583,1,5,1,4,5,1,5,5,5,2,4,4,5,5,0,10,neutral or dissatisfied
+34739,Female,disloyal Customer,24,Business travel,Eco,301,4,0,4,1,3,4,3,3,1,3,4,1,5,3,0,0,neutral or dissatisfied
+71114,Male,Loyal Customer,16,Personal Travel,Eco,2072,2,4,2,4,4,2,4,4,3,4,5,4,5,4,0,0,neutral or dissatisfied
+91848,Female,disloyal Customer,18,Business travel,Eco,1797,1,1,1,4,1,1,1,1,4,2,2,1,4,1,10,29,neutral or dissatisfied
+52125,Male,Loyal Customer,51,Personal Travel,Eco Plus,438,3,5,3,2,2,3,2,2,5,2,5,4,5,2,0,0,neutral or dissatisfied
+42247,Male,Loyal Customer,35,Business travel,Eco,451,2,2,2,2,2,2,2,2,3,2,4,2,4,2,0,0,neutral or dissatisfied
+75805,Male,Loyal Customer,41,Business travel,Eco Plus,813,3,3,3,3,3,3,3,3,4,5,4,1,3,3,65,67,neutral or dissatisfied
+27399,Male,Loyal Customer,53,Business travel,Eco,679,4,5,5,5,4,4,4,4,4,3,1,3,5,4,0,0,satisfied
+20196,Female,disloyal Customer,24,Business travel,Eco,349,5,3,5,3,3,5,3,3,2,5,4,3,3,3,0,0,satisfied
+122956,Female,Loyal Customer,50,Business travel,Business,328,3,3,3,3,5,4,4,5,5,5,5,5,5,3,2,9,satisfied
+8308,Female,Loyal Customer,50,Business travel,Business,2148,4,4,4,4,3,4,4,5,5,5,5,3,5,4,16,5,satisfied
+30554,Male,Loyal Customer,56,Personal Travel,Eco Plus,896,5,5,5,5,3,5,3,3,4,2,4,3,5,3,0,4,satisfied
+39878,Male,Loyal Customer,68,Personal Travel,Eco,272,4,4,4,3,1,4,3,1,2,2,4,2,3,1,0,2,satisfied
+96561,Female,Loyal Customer,50,Business travel,Business,2696,4,4,4,4,2,4,5,5,5,5,5,3,5,3,5,21,satisfied
+64300,Male,Loyal Customer,34,Business travel,Business,1192,2,2,2,2,3,4,5,5,5,5,5,4,5,3,0,0,satisfied
+122947,Male,Loyal Customer,60,Business travel,Business,3492,2,3,2,2,4,4,5,4,4,5,4,3,4,3,68,76,satisfied
+24143,Male,Loyal Customer,32,Business travel,Business,170,2,2,5,2,4,5,4,4,3,3,3,2,3,4,44,40,satisfied
+65675,Male,Loyal Customer,52,Business travel,Eco,526,4,4,4,4,4,4,4,4,4,2,2,5,5,4,0,0,satisfied
+91829,Female,Loyal Customer,23,Business travel,Business,588,2,2,2,2,3,3,3,3,5,2,4,3,4,3,56,49,satisfied
+30570,Female,Loyal Customer,46,Business travel,Business,3828,5,5,5,5,4,3,3,4,4,4,4,5,4,4,8,5,satisfied
+126637,Male,Loyal Customer,52,Business travel,Business,2470,3,3,3,3,5,4,5,4,4,4,4,4,4,4,17,0,satisfied
+68289,Female,Loyal Customer,17,Business travel,Business,806,3,3,3,3,5,5,5,5,1,3,2,4,4,5,0,0,satisfied
+40691,Male,Loyal Customer,27,Business travel,Business,3978,4,5,4,4,5,5,5,5,2,5,2,4,1,5,0,0,satisfied
+95421,Male,Loyal Customer,60,Business travel,Business,293,1,1,1,1,4,5,5,5,5,5,5,3,5,4,0,0,satisfied
+90532,Female,Loyal Customer,41,Business travel,Business,2714,3,4,3,3,2,4,4,3,3,3,3,5,3,4,0,0,satisfied
+114454,Female,Loyal Customer,35,Business travel,Business,390,4,4,4,4,3,4,5,5,5,5,5,5,5,3,0,0,satisfied
+58770,Female,Loyal Customer,34,Business travel,Business,1012,4,4,4,4,3,4,5,4,4,4,4,5,4,3,7,0,satisfied
+106364,Male,Loyal Customer,27,Business travel,Business,3339,1,1,1,1,3,3,3,3,5,2,4,3,5,3,25,15,satisfied
+69050,Female,Loyal Customer,47,Business travel,Business,1389,4,4,4,4,4,4,5,2,2,2,2,3,2,3,0,2,satisfied
+81028,Male,Loyal Customer,55,Business travel,Business,1175,3,3,3,3,3,5,5,5,5,5,5,3,5,3,0,0,satisfied
+95517,Female,Loyal Customer,39,Business travel,Eco Plus,189,4,5,5,5,4,4,4,4,2,2,2,4,3,4,58,60,satisfied
+54005,Female,Loyal Customer,24,Business travel,Business,2876,1,1,1,1,4,4,4,4,5,1,4,3,3,4,0,0,satisfied
+5899,Female,Loyal Customer,21,Business travel,Business,3038,4,4,4,4,4,4,5,4,3,4,4,4,5,4,2,0,satisfied
+60689,Male,Loyal Customer,43,Business travel,Business,1605,3,3,3,3,5,4,5,2,2,2,2,4,2,4,11,20,satisfied
+18693,Female,Loyal Customer,59,Business travel,Eco Plus,253,2,3,3,3,1,5,4,2,2,2,2,3,2,3,0,10,satisfied
+30349,Male,Loyal Customer,53,Business travel,Business,3471,1,1,1,1,5,4,4,5,5,5,5,3,5,3,0,0,satisfied
+69751,Female,Loyal Customer,25,Business travel,Business,3324,3,3,3,3,5,5,5,5,2,1,1,5,5,5,0,15,satisfied
+2944,Female,Loyal Customer,49,Business travel,Business,1813,2,2,2,2,3,5,5,5,5,5,5,3,5,5,0,0,satisfied
+41038,Male,Loyal Customer,27,Business travel,Business,3875,3,3,3,3,5,5,5,5,1,4,4,5,2,5,0,0,satisfied
+92192,Male,Loyal Customer,59,Business travel,Business,2079,5,5,5,5,2,4,5,5,5,5,5,4,5,5,0,0,satisfied
+32021,Male,Loyal Customer,32,Business travel,Business,101,3,2,3,3,4,5,5,4,2,3,3,5,5,4,0,1,satisfied
+67978,Female,Loyal Customer,39,Business travel,Business,3235,2,2,2,2,2,5,4,5,5,4,5,5,5,5,11,0,satisfied
+24368,Female,Loyal Customer,26,Business travel,Eco,669,3,3,3,3,3,4,4,3,3,5,1,3,4,3,0,8,satisfied
+3936,Male,Loyal Customer,45,Business travel,Business,2638,2,2,2,2,4,5,5,5,5,5,5,3,5,3,34,28,satisfied
+108092,Female,Loyal Customer,40,Business travel,Business,2334,2,2,2,2,5,4,4,5,5,5,5,3,5,4,50,54,satisfied
+85071,Male,Loyal Customer,45,Business travel,Business,1705,5,5,5,5,4,5,4,4,4,5,4,5,4,4,3,0,satisfied
+98437,Female,Loyal Customer,20,Business travel,Business,2118,1,1,1,1,5,5,5,5,3,3,5,4,4,5,78,80,satisfied
+3761,Male,Loyal Customer,31,Business travel,Business,2040,1,1,1,1,3,3,3,3,3,2,5,3,4,3,1,0,satisfied
+101864,Male,Loyal Customer,41,Business travel,Business,1747,1,1,1,1,5,4,5,5,5,5,5,3,5,4,20,34,satisfied
+53665,Male,Loyal Customer,35,Business travel,Eco,1190,4,3,3,3,4,4,4,4,2,2,3,5,4,4,0,0,satisfied
+59477,Male,Loyal Customer,46,Business travel,Business,811,5,5,5,5,4,4,5,5,5,5,5,5,5,4,16,0,satisfied
+70431,Female,Loyal Customer,60,Business travel,Business,187,4,4,4,4,4,5,5,4,4,4,5,5,4,4,0,0,satisfied
+69216,Female,Loyal Customer,53,Business travel,Business,733,4,4,4,4,3,5,4,5,5,5,5,3,5,3,0,0,satisfied
+101062,Male,Loyal Customer,30,Business travel,Business,368,4,4,4,4,4,4,4,4,1,2,3,2,5,4,0,0,satisfied
+41954,Female,Loyal Customer,43,Business travel,Business,618,4,4,4,4,1,4,4,4,4,4,4,4,4,3,0,0,satisfied
+59062,Male,Loyal Customer,46,Business travel,Business,1744,1,1,1,1,3,4,5,5,5,5,5,4,5,3,3,0,satisfied
+126125,Male,Loyal Customer,57,Business travel,Business,631,1,1,5,1,5,5,4,2,2,2,2,5,2,4,0,0,satisfied
+49812,Female,Loyal Customer,41,Business travel,Eco,373,4,4,4,4,4,4,4,4,1,1,3,1,4,4,6,0,satisfied
+77656,Male,Loyal Customer,45,Business travel,Business,696,3,3,3,3,3,4,4,4,4,5,4,5,4,4,0,0,satisfied
+65492,Male,Loyal Customer,52,Personal Travel,Eco,1303,4,5,4,5,4,4,4,4,4,3,5,2,4,4,0,0,satisfied
+33338,Male,Loyal Customer,61,Business travel,Business,2349,5,5,4,5,4,5,4,4,4,4,4,4,4,4,0,0,satisfied
+9820,Female,Loyal Customer,40,Business travel,Business,2590,1,1,1,1,3,4,4,5,5,5,5,3,5,5,11,0,satisfied
+71003,Female,Loyal Customer,39,Business travel,Business,802,4,4,4,4,2,5,5,5,5,5,5,4,5,3,57,74,satisfied
+38733,Female,Loyal Customer,59,Business travel,Eco,353,3,5,3,5,1,1,4,3,3,3,3,4,3,5,0,0,satisfied
+124668,Male,Loyal Customer,52,Business travel,Business,2617,4,4,4,4,5,5,4,5,5,5,5,4,5,3,0,3,satisfied
+37262,Female,Loyal Customer,25,Business travel,Eco,1010,0,5,0,3,3,0,5,3,1,4,5,2,1,3,0,0,satisfied
+18214,Male,Loyal Customer,49,Business travel,Business,3622,4,4,4,4,5,4,5,4,4,4,4,5,4,1,0,12,satisfied
+117438,Female,Loyal Customer,44,Business travel,Business,2995,4,4,4,4,2,4,4,5,5,5,5,5,5,4,35,44,satisfied
+87244,Female,Loyal Customer,52,Business travel,Business,1785,2,2,2,2,3,5,4,4,4,4,4,3,4,5,0,0,satisfied
+34127,Male,disloyal Customer,25,Business travel,Eco,1046,5,5,5,3,2,5,2,2,4,4,2,2,3,2,56,51,satisfied
+94566,Male,Loyal Customer,58,Business travel,Business,3824,1,1,1,1,2,5,5,3,3,4,3,4,3,5,0,0,satisfied
+127809,Male,Loyal Customer,49,Business travel,Business,1044,1,1,1,1,3,5,5,3,3,3,3,5,3,4,0,0,satisfied
+42615,Male,Loyal Customer,73,Business travel,Business,223,4,2,4,4,1,3,1,5,5,5,4,4,5,5,0,0,satisfied
+75181,Male,Loyal Customer,49,Business travel,Business,1726,5,5,5,5,4,3,4,5,5,5,5,5,5,5,0,0,satisfied
+26534,Male,Loyal Customer,60,Business travel,Business,705,4,4,4,4,3,3,5,4,4,4,4,2,4,3,0,0,satisfied
+6008,Male,disloyal Customer,19,Business travel,Business,672,4,4,4,1,4,2,2,4,4,5,5,2,3,2,1,136,satisfied
+74936,Male,Loyal Customer,58,Business travel,Business,2475,3,3,3,3,5,4,5,5,5,5,5,4,5,3,0,0,satisfied
+60968,Female,Loyal Customer,50,Personal Travel,Eco,888,4,4,3,2,1,3,4,3,3,3,3,5,3,4,3,5,satisfied
+68464,Female,Loyal Customer,48,Business travel,Business,2684,1,1,1,1,3,5,4,5,5,5,5,4,5,3,0,0,satisfied
+92041,Male,Loyal Customer,40,Business travel,Business,1535,2,2,2,2,4,4,5,5,5,5,5,4,5,5,0,0,satisfied
+2740,Male,Loyal Customer,58,Business travel,Business,772,3,3,3,3,5,4,4,5,5,5,5,5,5,3,0,0,satisfied
+122971,Male,Loyal Customer,48,Business travel,Business,2413,3,3,3,3,4,5,4,5,5,5,5,3,5,5,20,10,satisfied
+86391,Female,Loyal Customer,41,Business travel,Business,3093,2,2,2,2,4,5,4,5,5,5,5,4,5,3,0,0,satisfied
+63719,Female,disloyal Customer,26,Business travel,Business,1140,4,4,4,1,3,4,3,3,5,4,5,5,5,3,0,0,satisfied
+99875,Female,Loyal Customer,47,Business travel,Business,1436,3,3,3,3,4,4,4,3,3,3,3,5,3,4,0,0,satisfied
+5595,Male,disloyal Customer,23,Business travel,Eco,685,0,0,0,1,1,0,1,1,4,4,4,5,5,1,0,0,satisfied
+114981,Female,Loyal Customer,56,Business travel,Business,2370,2,2,3,2,5,5,5,5,5,5,5,3,5,4,3,0,satisfied
+39476,Male,Loyal Customer,38,Business travel,Business,3161,1,1,5,1,5,1,2,2,2,2,2,4,2,2,0,0,satisfied
+24205,Female,Loyal Customer,39,Business travel,Eco,147,4,5,4,4,4,4,4,4,5,4,1,5,4,4,0,0,satisfied
+11691,Male,Loyal Customer,47,Business travel,Business,395,5,5,5,5,3,5,5,5,5,5,5,4,5,4,69,52,satisfied
+126519,Female,Loyal Customer,58,Business travel,Business,3262,3,3,3,3,4,5,4,4,4,4,5,4,4,3,1,0,satisfied
+20093,Male,Loyal Customer,42,Business travel,Business,416,1,1,2,1,3,3,1,4,4,4,4,5,4,5,88,69,satisfied
+1010,Female,Loyal Customer,53,Business travel,Business,3993,1,1,1,1,5,1,1,5,5,5,4,5,5,5,0,0,satisfied
+6117,Female,Loyal Customer,58,Business travel,Business,3085,5,5,5,5,2,5,4,4,4,4,4,3,4,3,0,0,satisfied
+87155,Female,Loyal Customer,40,Business travel,Business,3631,3,3,3,3,3,5,5,5,5,5,5,4,5,5,0,0,satisfied
+88631,Female,Loyal Customer,38,Personal Travel,Eco,404,4,5,4,1,3,4,5,3,4,5,5,3,5,3,0,0,satisfied
+510,Female,Loyal Customer,52,Business travel,Business,354,1,1,1,1,2,5,4,4,4,4,4,3,4,3,0,0,satisfied
+90226,Female,Loyal Customer,55,Business travel,Business,2639,3,3,3,3,3,5,5,5,5,5,5,5,5,4,0,0,satisfied
+31754,Female,Loyal Customer,47,Business travel,Business,2334,1,1,1,1,2,5,5,5,5,5,5,3,5,3,0,0,satisfied
+112793,Female,Loyal Customer,26,Business travel,Business,1476,4,4,4,4,4,4,4,4,4,5,5,4,4,4,176,159,satisfied
+66381,Female,Loyal Customer,49,Business travel,Business,1562,5,5,3,5,5,5,4,4,4,4,4,3,4,3,0,6,satisfied
+33799,Female,Loyal Customer,44,Business travel,Business,1521,5,5,5,5,1,1,1,5,5,5,5,4,5,5,85,66,satisfied
+10239,Female,Loyal Customer,60,Personal Travel,Business,458,0,4,0,4,4,3,4,3,3,0,3,1,3,4,20,4,satisfied
+15206,Female,Loyal Customer,41,Business travel,Business,2221,1,1,4,1,3,5,4,5,5,5,5,5,5,3,25,29,satisfied
+107800,Female,Loyal Customer,48,Business travel,Business,2927,4,4,4,4,2,5,5,5,5,5,5,4,5,5,17,1,satisfied
+77333,Male,Loyal Customer,23,Business travel,Business,2257,2,2,2,2,4,4,4,4,4,3,4,3,4,4,0,0,satisfied
+53983,Female,Loyal Customer,55,Business travel,Business,1825,3,3,3,3,4,5,5,4,4,4,4,4,4,5,14,1,satisfied
+75637,Male,disloyal Customer,44,Business travel,Business,304,3,3,3,4,2,3,2,2,4,3,5,3,5,2,0,0,satisfied
+36332,Female,Loyal Customer,43,Business travel,Eco,187,4,2,2,2,4,4,4,3,5,5,1,4,3,4,129,147,satisfied
+122960,Male,Loyal Customer,45,Business travel,Business,1621,5,5,5,5,2,5,4,2,2,2,2,4,2,4,0,0,satisfied
+86424,Male,Loyal Customer,48,Business travel,Business,2834,2,2,5,2,4,5,4,4,4,4,4,4,4,5,17,24,satisfied
+117274,Male,Loyal Customer,51,Business travel,Business,2228,0,0,0,4,4,4,4,1,1,1,1,3,1,5,1,0,satisfied
+59315,Male,Loyal Customer,51,Business travel,Business,2449,1,1,5,1,5,5,4,4,4,4,4,4,4,3,0,0,satisfied
+58372,Female,disloyal Customer,21,Business travel,Eco,733,4,5,5,4,3,5,3,3,3,4,4,5,5,3,0,0,satisfied
+41871,Female,Loyal Customer,59,Business travel,Eco Plus,483,5,4,4,4,1,5,2,5,5,5,5,1,5,4,0,4,satisfied
+93914,Male,Loyal Customer,42,Business travel,Business,1697,1,1,1,1,5,5,5,3,3,4,3,5,3,3,59,55,satisfied
+109807,Male,Loyal Customer,59,Business travel,Business,3652,3,3,3,3,4,5,4,3,3,3,3,5,3,3,15,0,satisfied
+28360,Male,Loyal Customer,47,Business travel,Eco Plus,467,4,4,4,4,4,4,4,4,5,3,4,4,4,4,20,8,satisfied
+7409,Female,Loyal Customer,41,Business travel,Business,1940,1,1,1,1,4,4,5,4,4,4,4,4,4,4,9,2,satisfied
+8494,Female,Loyal Customer,57,Business travel,Business,3535,3,5,3,3,4,5,5,5,5,5,5,4,5,5,0,0,satisfied
+94639,Female,Loyal Customer,60,Business travel,Business,189,3,3,3,3,3,5,4,5,5,5,4,5,5,4,1,2,satisfied
+80648,Male,Loyal Customer,34,Business travel,Business,821,5,5,5,5,2,4,4,4,4,4,4,5,4,4,0,0,satisfied
+65461,Male,Loyal Customer,25,Business travel,Business,3367,5,5,5,5,4,4,4,4,4,3,5,3,5,4,11,0,satisfied
+39229,Male,Loyal Customer,32,Business travel,Eco,67,4,4,4,4,4,4,4,4,5,2,5,3,4,4,68,72,satisfied
+82026,Male,Loyal Customer,63,Personal Travel,Eco,1522,5,4,5,2,4,5,4,4,4,2,4,3,5,4,0,0,satisfied
+47442,Male,Loyal Customer,45,Business travel,Eco,141,4,2,2,2,4,4,4,4,1,1,4,4,3,4,1,0,satisfied
+93874,Female,Loyal Customer,37,Business travel,Business,1994,2,2,2,2,2,5,4,4,4,4,4,4,4,4,0,0,satisfied
+92588,Male,Loyal Customer,53,Business travel,Business,2158,1,1,1,1,4,4,5,5,5,5,5,5,5,4,80,66,satisfied
+86771,Female,Loyal Customer,49,Business travel,Business,484,2,2,5,2,3,5,5,4,4,4,4,5,4,3,0,0,satisfied
+102074,Male,Loyal Customer,50,Business travel,Business,2246,5,5,5,5,3,4,5,4,4,4,4,5,4,4,23,16,satisfied
+57288,Male,Loyal Customer,31,Business travel,Business,628,1,1,1,1,2,2,2,2,3,3,5,5,4,2,0,0,satisfied
+20320,Female,Loyal Customer,49,Business travel,Business,265,0,0,0,2,4,4,2,4,5,4,5,2,3,2,151,138,satisfied
+38295,Female,Loyal Customer,36,Business travel,Eco,2342,5,3,3,3,5,5,5,4,2,3,2,5,3,5,9,20,satisfied
+103832,Male,Loyal Customer,69,Business travel,Business,1695,5,5,5,5,3,4,4,4,4,4,4,3,4,5,1,0,satisfied
+87762,Female,Loyal Customer,51,Business travel,Business,214,2,2,4,2,2,4,4,5,5,5,5,4,5,4,0,0,satisfied
+39875,Female,Loyal Customer,26,Personal Travel,Eco,221,0,2,0,4,5,0,5,5,2,5,3,4,3,5,0,0,satisfied
+6263,Male,Loyal Customer,44,Business travel,Business,1543,4,4,4,4,3,4,4,3,3,4,3,5,3,4,0,0,satisfied
+63125,Male,Loyal Customer,45,Business travel,Business,2215,3,3,2,3,4,4,4,5,5,5,5,4,5,3,62,47,satisfied
+66495,Male,Loyal Customer,53,Business travel,Business,1638,5,5,5,5,4,5,4,5,5,5,5,5,5,3,0,0,satisfied
+68013,Female,Loyal Customer,47,Business travel,Business,2886,4,4,4,4,3,4,4,5,5,5,5,5,5,3,0,0,satisfied
+63860,Female,Loyal Customer,39,Business travel,Business,2068,3,5,3,3,5,5,4,4,4,4,4,5,4,4,0,0,satisfied
+105859,Female,Loyal Customer,60,Business travel,Business,925,1,1,1,1,4,4,5,2,2,2,2,5,2,4,0,0,satisfied
+2053,Male,Loyal Customer,33,Business travel,Business,2860,3,3,4,3,4,4,4,4,5,4,5,3,5,4,0,7,satisfied
+73560,Female,Loyal Customer,58,Business travel,Business,3635,1,1,4,1,5,5,5,5,5,5,4,4,5,4,1,0,satisfied
+68070,Male,Loyal Customer,53,Business travel,Business,868,4,4,4,4,4,4,5,3,3,3,3,5,3,5,0,0,satisfied
+58734,Male,Loyal Customer,57,Business travel,Business,1957,2,2,2,2,3,5,5,5,5,5,5,3,5,5,11,34,satisfied
+82381,Male,Loyal Customer,45,Business travel,Business,500,1,1,1,1,2,4,4,3,3,3,3,5,3,5,0,0,satisfied
+120580,Female,Loyal Customer,34,Business travel,Business,3136,2,2,2,2,2,5,4,5,5,5,5,4,5,4,0,0,satisfied
+38924,Male,Loyal Customer,36,Business travel,Business,2579,3,3,4,3,3,4,2,5,5,5,5,4,5,5,0,0,satisfied
+42676,Female,Loyal Customer,26,Business travel,Business,627,2,2,2,2,5,5,5,5,1,5,3,1,3,5,0,0,satisfied
+99774,Male,Loyal Customer,57,Business travel,Business,1524,3,3,3,3,2,5,4,5,5,5,5,3,5,5,0,0,satisfied
+3479,Male,Loyal Customer,60,Business travel,Business,3026,2,2,2,2,4,4,4,3,5,5,4,4,4,4,304,297,satisfied
+117022,Female,disloyal Customer,39,Business travel,Business,338,5,4,4,1,4,4,5,4,5,3,5,3,4,4,7,1,satisfied
+49612,Male,Loyal Customer,37,Business travel,Business,110,4,4,4,4,5,3,3,4,4,4,4,4,4,4,1,0,satisfied
+27355,Male,Loyal Customer,32,Business travel,Eco,1050,0,1,1,3,2,1,2,2,2,2,5,1,4,2,0,0,satisfied
+114919,Female,Loyal Customer,43,Business travel,Business,2303,4,4,4,4,5,5,5,2,2,2,2,3,2,3,4,4,satisfied
+37320,Female,Loyal Customer,27,Business travel,Business,3869,1,1,1,1,4,4,4,2,5,2,1,4,1,4,122,177,satisfied
+70275,Male,Loyal Customer,54,Business travel,Business,852,3,3,3,3,4,4,4,5,5,5,5,4,5,5,0,0,satisfied
+109627,Male,Loyal Customer,26,Business travel,Business,3443,4,4,4,4,5,5,5,5,4,3,4,3,5,5,30,9,satisfied
+123973,Female,Loyal Customer,43,Business travel,Business,184,5,5,5,5,4,4,4,4,4,4,5,4,4,4,0,0,satisfied
+87631,Female,Loyal Customer,42,Business travel,Business,2709,1,1,1,1,4,5,4,1,1,2,1,4,1,3,0,0,satisfied
+46592,Male,Loyal Customer,57,Business travel,Business,141,0,5,0,1,3,3,5,5,5,5,5,4,5,5,0,0,satisfied
+34684,Female,Loyal Customer,33,Business travel,Business,3125,1,1,1,1,4,2,1,5,5,5,5,1,5,2,0,0,satisfied
+18393,Female,Loyal Customer,55,Business travel,Eco,378,4,2,2,2,3,3,2,4,4,4,4,5,4,3,0,0,satisfied
+123394,Female,Loyal Customer,30,Business travel,Business,1337,1,1,1,1,3,4,3,3,3,3,5,3,4,3,0,0,satisfied
+61169,Female,Loyal Customer,58,Business travel,Business,967,1,1,1,1,4,4,5,1,1,2,1,3,1,3,0,6,satisfied
+79169,Female,Loyal Customer,24,Business travel,Business,2422,1,1,1,1,4,4,4,3,3,3,4,4,5,4,0,0,satisfied
+30629,Female,Loyal Customer,49,Business travel,Eco,533,5,3,3,3,3,4,2,5,5,5,5,1,5,2,5,4,satisfied
+112239,Male,Loyal Customer,45,Business travel,Business,1546,4,2,4,4,5,4,5,5,5,5,5,4,5,3,0,0,satisfied
+67641,Female,Loyal Customer,52,Business travel,Business,1438,3,3,3,3,5,5,5,5,5,5,5,4,5,4,0,0,satisfied
+49370,Female,Loyal Customer,50,Business travel,Business,1777,4,4,4,4,2,5,5,4,4,4,5,4,4,5,0,0,satisfied
+118004,Male,Loyal Customer,29,Business travel,Business,1037,1,1,1,1,4,5,4,4,5,5,4,4,4,4,30,33,satisfied
+47225,Male,Loyal Customer,28,Business travel,Eco Plus,748,4,3,3,3,4,4,4,4,4,1,2,2,2,4,120,112,satisfied
+13691,Male,Loyal Customer,23,Business travel,Business,1759,3,3,3,3,4,4,4,4,2,3,5,3,3,4,0,0,satisfied
+69690,Female,Loyal Customer,42,Business travel,Business,1372,4,4,4,4,5,5,5,5,5,5,5,4,5,5,0,26,satisfied
+61014,Male,Loyal Customer,59,Business travel,Business,3365,1,1,1,1,2,2,2,4,5,4,5,2,3,2,16,8,satisfied
+93388,Male,disloyal Customer,24,Business travel,Eco,605,4,5,4,4,3,4,1,3,5,3,4,3,4,3,0,2,satisfied
+69905,Male,Loyal Customer,55,Business travel,Business,1514,3,3,3,3,4,4,4,4,4,4,4,3,4,5,1,0,satisfied
+76712,Female,Loyal Customer,30,Business travel,Business,1736,4,4,4,4,4,4,4,4,4,4,5,5,4,4,3,0,satisfied
+89607,Male,disloyal Customer,44,Business travel,Business,1096,4,5,5,4,4,3,3,4,4,5,5,3,4,3,173,160,satisfied
+37955,Male,Loyal Customer,50,Business travel,Business,1724,5,5,5,5,5,4,5,4,4,4,4,5,4,5,1,5,satisfied
+17810,Female,Loyal Customer,25,Business travel,Business,2582,4,4,4,4,4,4,4,4,4,3,1,1,2,4,0,0,satisfied
+53649,Male,Loyal Customer,47,Business travel,Eco Plus,1874,5,5,5,5,5,5,5,5,2,3,4,5,2,5,20,3,satisfied
+52128,Male,Loyal Customer,56,Business travel,Business,3998,3,3,3,3,4,4,5,4,4,5,4,4,4,5,0,0,satisfied
+77557,Female,Loyal Customer,43,Personal Travel,Eco,986,5,5,5,1,4,4,5,4,4,5,4,5,4,4,12,0,satisfied
+74263,Female,disloyal Customer,24,Business travel,Eco,748,4,4,4,3,1,4,1,1,4,5,5,3,5,1,0,0,satisfied
+18608,Male,Loyal Customer,19,Business travel,Eco,190,4,4,3,4,4,4,4,4,1,1,4,1,2,4,0,0,satisfied
+96780,Female,Loyal Customer,41,Business travel,Business,849,5,5,5,5,4,4,4,2,2,3,2,4,2,4,0,0,satisfied
+57255,Female,Loyal Customer,39,Business travel,Business,628,5,5,5,5,5,5,5,4,4,4,4,3,4,5,0,0,satisfied
+4349,Female,Loyal Customer,59,Business travel,Business,618,5,4,5,5,3,5,5,5,5,5,5,3,5,3,0,12,satisfied
+126024,Female,disloyal Customer,21,Business travel,Eco,468,5,0,5,4,1,5,4,1,4,2,4,3,5,1,30,19,satisfied
+64276,Female,Loyal Customer,52,Business travel,Business,3295,1,1,1,1,5,4,4,5,5,5,5,4,5,5,9,0,satisfied
+68399,Male,Loyal Customer,51,Business travel,Business,1045,3,3,1,3,2,4,4,5,5,5,5,3,5,3,0,4,satisfied
+106089,Female,disloyal Customer,23,Business travel,Eco,302,5,5,5,1,1,5,1,1,3,3,4,3,4,1,28,22,satisfied
+68295,Female,Loyal Customer,20,Business travel,Business,1797,5,5,5,5,5,5,5,5,4,3,3,5,4,5,0,3,satisfied
+23524,Female,Loyal Customer,47,Business travel,Eco Plus,349,4,5,5,5,4,5,5,1,2,4,5,5,2,5,140,123,satisfied
+109643,Female,Loyal Customer,23,Business travel,Business,829,2,2,2,2,4,4,4,4,4,3,4,5,4,4,4,1,satisfied
+43949,Male,Loyal Customer,49,Business travel,Business,473,2,2,2,2,3,3,2,5,5,5,5,3,5,3,49,45,satisfied
+33258,Male,Loyal Customer,46,Personal Travel,Eco Plus,102,0,4,0,3,1,0,1,1,4,1,4,3,4,1,2,4,satisfied
+9904,Male,Loyal Customer,47,Business travel,Business,3157,2,2,2,2,3,4,5,1,1,2,1,3,1,3,98,103,satisfied
+64674,Female,Loyal Customer,57,Business travel,Business,2968,1,1,1,1,2,5,4,5,5,5,5,3,5,5,0,0,satisfied
+93519,Female,Loyal Customer,22,Business travel,Business,3650,2,2,2,2,4,4,4,4,3,2,4,4,5,4,10,33,satisfied
+106955,Male,Loyal Customer,47,Business travel,Business,972,2,2,2,2,3,5,5,5,5,5,5,4,5,4,1,0,satisfied
+3820,Male,Loyal Customer,49,Business travel,Business,2081,2,2,2,2,2,4,5,3,3,4,3,4,3,3,21,0,satisfied
+56903,Male,Loyal Customer,46,Business travel,Business,2565,1,1,2,1,4,5,5,3,5,4,5,5,5,5,13,9,satisfied
+122831,Female,Loyal Customer,50,Business travel,Business,599,5,5,5,5,3,5,4,5,5,5,5,3,5,4,0,2,satisfied
+37400,Male,disloyal Customer,22,Business travel,Eco,1118,4,4,4,3,2,4,2,2,4,2,5,1,4,2,31,13,satisfied
+101335,Female,Loyal Customer,25,Business travel,Business,1771,1,1,1,1,4,4,4,4,4,5,4,4,4,4,25,0,satisfied
+32030,Male,Loyal Customer,53,Business travel,Business,216,4,4,4,4,2,2,3,4,4,5,3,1,4,4,0,0,satisfied
+89115,Male,Loyal Customer,44,Business travel,Business,2116,2,2,2,2,4,4,4,4,4,4,4,3,4,3,25,14,satisfied
+56466,Male,Loyal Customer,59,Business travel,Business,2620,3,3,3,3,4,4,5,4,4,4,4,4,4,3,7,0,satisfied
+28357,Female,Loyal Customer,25,Business travel,Eco Plus,867,5,1,1,1,5,5,5,5,2,5,1,1,4,5,4,0,satisfied
+118037,Female,Loyal Customer,54,Business travel,Business,2633,1,1,1,1,3,5,4,4,4,4,4,3,4,3,54,35,satisfied
+44460,Male,Loyal Customer,52,Business travel,Eco,196,4,1,1,1,5,4,5,5,4,1,3,4,1,5,37,32,satisfied
+32520,Male,Loyal Customer,38,Business travel,Eco,101,5,1,1,1,5,5,5,5,1,5,1,5,1,5,0,12,satisfied
+40176,Female,Loyal Customer,41,Business travel,Business,347,3,3,3,3,5,1,3,5,5,5,5,1,5,1,0,0,satisfied
+85678,Female,Loyal Customer,37,Business travel,Eco Plus,503,4,1,1,1,4,4,4,4,1,2,3,4,1,4,0,0,satisfied
+23998,Male,Loyal Customer,47,Business travel,Eco,427,4,3,4,4,4,4,4,4,4,5,1,1,5,4,0,0,satisfied
+24470,Female,Loyal Customer,27,Business travel,Business,3186,3,3,3,3,4,4,4,4,2,2,4,1,5,4,109,120,satisfied
+83638,Female,Loyal Customer,40,Business travel,Business,3061,1,1,1,1,3,5,5,2,2,3,2,4,2,3,0,22,satisfied
+81468,Female,Loyal Customer,23,Business travel,Business,3541,4,4,4,4,5,5,5,5,3,3,5,4,4,5,0,0,satisfied
+47048,Male,Loyal Customer,26,Business travel,Business,1842,4,4,4,4,4,4,4,4,5,5,2,4,3,4,0,8,satisfied
+19457,Male,Loyal Customer,60,Business travel,Business,84,2,2,1,2,5,5,4,5,5,5,5,3,5,5,46,57,satisfied
+78408,Female,Loyal Customer,58,Business travel,Business,3663,5,5,1,5,2,4,4,4,4,4,4,4,4,3,0,0,satisfied
+28123,Male,disloyal Customer,10,Business travel,Eco,550,4,0,4,1,3,4,3,3,2,2,4,4,3,3,0,0,satisfied
+42183,Male,Loyal Customer,40,Business travel,Eco,817,3,4,4,4,3,3,3,3,1,5,4,1,2,3,0,0,satisfied
+41834,Male,disloyal Customer,20,Business travel,Eco,462,4,0,4,3,3,4,1,3,2,2,3,2,1,3,0,0,satisfied
+53433,Male,Loyal Customer,39,Business travel,Eco,2442,4,1,2,1,5,4,4,2,4,4,5,4,2,4,5,18,satisfied
+106804,Female,Loyal Customer,50,Personal Travel,Eco,977,5,2,5,3,2,4,3,5,5,5,5,4,5,1,0,16,satisfied
+41013,Male,Loyal Customer,43,Business travel,Business,1774,2,2,5,2,3,4,4,3,3,3,3,4,3,3,0,8,satisfied
+111841,Female,Loyal Customer,27,Business travel,Business,1865,2,3,2,2,5,4,5,5,4,2,4,3,5,5,0,0,satisfied
+10356,Male,Loyal Customer,52,Business travel,Business,3326,4,4,4,4,5,5,5,5,5,5,5,4,5,5,16,24,satisfied
+100479,Female,Loyal Customer,51,Business travel,Business,580,3,3,3,3,5,4,5,5,5,5,5,4,5,5,17,2,satisfied
+65871,Male,Loyal Customer,9,Personal Travel,Eco,1389,5,4,5,2,4,5,4,4,2,3,4,3,2,4,0,0,satisfied
+74433,Male,Loyal Customer,50,Business travel,Business,2000,3,3,3,3,4,5,4,4,4,4,4,3,4,3,0,0,satisfied
+15230,Male,Loyal Customer,39,Business travel,Business,3489,4,4,4,4,3,4,2,4,4,4,4,1,4,2,0,0,satisfied
+124969,Female,Loyal Customer,45,Business travel,Business,3312,3,3,3,3,4,5,4,5,5,5,5,4,5,5,28,34,satisfied
+55870,Male,disloyal Customer,23,Business travel,Eco,528,5,0,5,1,2,5,2,2,4,4,4,3,5,2,0,25,satisfied
+54801,Male,Loyal Customer,32,Business travel,Business,862,4,4,4,4,5,4,5,5,4,1,4,4,3,5,0,0,satisfied
+12685,Male,Loyal Customer,62,Business travel,Eco,689,4,5,5,5,4,4,4,2,1,3,4,4,5,4,144,122,satisfied
+27009,Male,disloyal Customer,22,Business travel,Eco,467,4,0,4,1,5,4,5,5,3,5,4,4,1,5,0,0,satisfied
+111134,Female,Loyal Customer,34,Business travel,Business,3540,3,3,3,3,3,5,5,4,4,4,4,4,4,5,0,0,satisfied
+55646,Male,Loyal Customer,52,Business travel,Business,315,2,2,2,2,5,5,4,5,5,5,5,3,5,5,57,65,satisfied
+80234,Male,Loyal Customer,25,Business travel,Business,3601,3,3,3,3,4,4,4,4,4,5,5,3,4,4,0,0,satisfied
+116567,Male,Loyal Customer,59,Business travel,Business,3298,2,2,2,2,5,4,4,4,4,4,4,3,4,4,29,24,satisfied
+100972,Male,Loyal Customer,49,Business travel,Business,1524,5,5,5,5,4,5,4,4,4,4,4,3,4,3,0,0,satisfied
+89931,Male,disloyal Customer,18,Business travel,Eco,1416,5,5,5,4,2,5,2,2,4,5,2,4,5,2,0,0,satisfied
+83014,Male,disloyal Customer,27,Business travel,Business,1127,5,5,5,2,4,5,3,4,3,2,5,4,4,4,61,51,satisfied
+16791,Male,Loyal Customer,47,Personal Travel,Eco Plus,569,4,4,3,1,1,3,1,1,5,2,5,5,5,1,0,0,satisfied
+54715,Male,Loyal Customer,28,Personal Travel,Eco,787,5,5,5,1,5,5,4,5,4,5,4,4,4,5,0,0,satisfied
+105844,Female,disloyal Customer,22,Business travel,Business,919,5,0,5,3,2,5,2,2,3,3,4,5,5,2,4,8,satisfied
+124227,Female,disloyal Customer,37,Business travel,Business,1423,5,5,5,4,2,5,2,2,4,3,5,5,5,2,0,0,satisfied
+90332,Male,Loyal Customer,52,Business travel,Business,406,1,1,1,1,3,5,4,5,5,5,5,4,5,3,0,1,satisfied
+115243,Female,disloyal Customer,20,Business travel,Business,446,5,2,5,3,2,2,2,2,3,5,4,3,5,2,2,1,satisfied
+108307,Female,Loyal Customer,59,Business travel,Business,1838,4,4,4,4,5,4,5,4,4,4,4,4,4,4,33,44,satisfied
+98017,Female,Loyal Customer,54,Business travel,Business,2782,5,5,5,5,2,5,4,3,3,3,3,3,3,3,0,0,satisfied
+79041,Male,disloyal Customer,24,Business travel,Business,356,5,4,5,1,1,5,1,1,5,4,4,4,5,1,0,0,satisfied
+113061,Male,Loyal Customer,39,Business travel,Business,1961,1,1,1,1,5,5,4,4,4,4,4,5,4,5,0,0,satisfied
+36292,Male,Loyal Customer,57,Business travel,Business,2901,5,5,5,5,2,1,5,4,4,4,4,1,4,3,0,5,satisfied
+2507,Female,disloyal Customer,50,Business travel,Business,181,4,4,4,5,4,4,2,4,4,4,4,5,4,4,0,0,satisfied
+2019,Male,Loyal Customer,41,Business travel,Business,3292,5,5,5,5,3,4,4,4,4,4,4,4,4,3,0,0,satisfied
+69046,Female,Loyal Customer,60,Business travel,Business,1389,4,4,4,4,5,5,4,4,4,4,4,4,4,4,0,8,satisfied
+104287,Female,Loyal Customer,42,Business travel,Business,1875,5,5,5,5,5,5,5,5,5,5,5,5,5,4,0,0,satisfied
+96387,Male,Loyal Customer,41,Business travel,Business,1407,1,1,2,1,2,5,5,2,2,2,2,5,2,3,2,0,satisfied
+45409,Female,Loyal Customer,52,Business travel,Business,458,3,3,3,3,4,2,3,4,4,4,4,4,4,1,3,12,satisfied
+28076,Female,Loyal Customer,45,Business travel,Eco Plus,2562,4,5,5,5,4,4,4,5,5,3,5,4,1,4,0,0,satisfied
+35100,Male,Loyal Customer,31,Business travel,Business,1028,3,3,3,3,5,5,5,5,1,5,3,3,2,5,0,49,satisfied
+1939,Male,Loyal Customer,59,Business travel,Business,2480,3,3,3,3,4,4,4,4,4,4,4,5,4,4,4,0,satisfied
+58390,Female,disloyal Customer,30,Business travel,Business,733,4,4,4,2,5,4,5,5,4,3,4,3,4,5,36,29,satisfied
+28010,Female,disloyal Customer,14,Business travel,Eco,763,4,4,4,2,4,4,4,4,3,5,1,4,5,4,0,0,satisfied
+10075,Female,Loyal Customer,57,Business travel,Business,2390,4,4,4,4,3,4,4,2,2,3,2,3,2,5,0,16,satisfied
+86067,Female,Loyal Customer,40,Business travel,Business,3084,3,3,4,3,3,5,4,4,4,4,4,3,4,3,0,0,satisfied
+35694,Male,Loyal Customer,76,Business travel,Business,3680,4,4,4,4,5,5,5,5,5,4,5,5,2,5,23,28,satisfied
+121926,Female,Loyal Customer,47,Business travel,Business,3743,5,5,2,5,2,5,5,4,4,4,4,4,4,3,0,0,satisfied
+93741,Male,Loyal Customer,57,Business travel,Business,368,3,3,3,3,4,4,4,4,4,4,4,4,4,3,0,0,satisfied
+22913,Male,Loyal Customer,56,Business travel,Eco,630,5,2,2,2,5,5,5,5,4,3,2,2,3,5,76,63,satisfied
+19645,Male,Loyal Customer,45,Business travel,Eco Plus,642,2,4,4,4,3,2,3,3,3,5,2,1,5,3,0,0,satisfied
+99087,Male,Loyal Customer,54,Business travel,Business,3128,5,5,5,5,2,5,5,4,4,4,4,4,4,4,3,0,satisfied
+95642,Female,Loyal Customer,22,Personal Travel,Eco Plus,484,4,5,4,3,4,4,4,4,2,5,5,1,4,4,4,2,satisfied
+86410,Female,Loyal Customer,57,Business travel,Business,762,2,2,2,2,2,4,4,4,4,4,4,4,4,3,11,1,satisfied
+116888,Male,Loyal Customer,55,Business travel,Business,304,0,0,0,2,2,4,5,3,3,3,3,5,3,3,0,0,satisfied
+46858,Female,Loyal Customer,41,Business travel,Business,737,2,2,2,2,1,2,2,5,5,5,5,2,5,2,0,0,satisfied
+2396,Female,Loyal Customer,54,Business travel,Business,1708,5,5,3,5,4,4,5,3,3,3,3,4,3,4,17,21,satisfied
+63499,Male,Loyal Customer,48,Business travel,Business,1956,5,5,5,5,3,5,4,5,5,4,5,3,5,4,32,14,satisfied
+77881,Female,Loyal Customer,39,Business travel,Business,700,1,1,1,1,5,5,4,3,3,3,3,4,3,4,21,16,satisfied
+120103,Female,Loyal Customer,44,Business travel,Business,1576,2,2,2,2,3,5,4,5,5,5,5,4,5,4,0,0,satisfied
+55984,Male,Loyal Customer,54,Business travel,Business,1620,3,3,3,3,3,5,4,4,4,4,4,4,4,4,15,2,satisfied
+12270,Male,Loyal Customer,55,Business travel,Business,192,5,1,5,5,2,4,2,5,5,5,3,4,5,3,6,0,satisfied
+74774,Male,Loyal Customer,44,Business travel,Business,1171,3,3,3,3,3,4,5,3,3,3,3,3,3,5,21,6,satisfied
+42982,Female,Loyal Customer,47,Business travel,Business,3509,2,2,2,2,3,5,4,5,5,5,5,2,5,1,47,41,satisfied
+108581,Female,disloyal Customer,24,Business travel,Eco,696,4,4,4,4,1,4,1,1,3,4,4,5,5,1,0,0,satisfied
+60218,Male,Loyal Customer,51,Business travel,Business,1546,1,1,1,1,2,5,5,4,4,4,4,3,4,5,0,19,satisfied
+126964,Female,Loyal Customer,48,Business travel,Business,3587,3,3,3,3,4,4,4,3,3,3,3,3,3,4,0,0,satisfied
+66115,Male,Loyal Customer,59,Business travel,Business,583,1,1,1,1,2,5,4,4,4,4,4,5,4,3,0,4,satisfied
+61473,Male,Loyal Customer,31,Business travel,Business,2253,1,5,1,1,5,5,5,5,3,5,3,4,4,5,2,2,satisfied
+10476,Male,Loyal Customer,43,Business travel,Business,3092,0,4,0,4,3,4,4,5,5,5,5,4,5,4,0,0,satisfied
+100124,Female,Loyal Customer,43,Business travel,Business,3455,4,4,4,4,2,5,4,4,4,4,4,4,4,5,20,21,satisfied
+78280,Female,Loyal Customer,47,Business travel,Business,1598,1,1,1,1,4,3,5,3,3,3,3,3,3,4,0,0,satisfied
+121673,Male,Loyal Customer,61,Personal Travel,Eco,511,4,4,4,1,1,4,1,1,4,5,5,4,4,1,0,0,satisfied
+74227,Female,Loyal Customer,47,Business travel,Business,1007,5,5,5,5,2,5,4,5,5,5,5,3,5,3,72,49,satisfied
+81567,Female,disloyal Customer,21,Business travel,Business,536,4,0,4,3,5,4,5,5,2,1,4,5,2,5,0,0,satisfied
+20592,Female,Loyal Customer,42,Business travel,Eco Plus,773,4,1,3,1,2,3,5,4,4,4,4,1,4,4,16,9,satisfied
+96168,Female,Loyal Customer,43,Business travel,Business,1770,5,5,5,5,5,5,4,4,4,4,4,4,4,3,17,8,satisfied
+39003,Female,Loyal Customer,35,Business travel,Business,2378,0,0,0,4,4,4,5,5,5,5,5,3,5,2,4,17,satisfied
+113162,Female,Loyal Customer,55,Business travel,Business,1987,1,1,1,1,2,4,4,3,3,3,3,5,3,4,0,0,satisfied
+120102,Female,Loyal Customer,41,Business travel,Business,1576,2,2,2,2,2,5,4,3,3,3,3,3,3,5,0,0,satisfied
+12080,Female,Loyal Customer,26,Business travel,Eco Plus,376,4,4,4,4,5,5,4,5,1,2,4,3,1,5,0,0,satisfied
+26369,Female,Loyal Customer,42,Business travel,Business,1891,3,3,3,3,1,2,1,5,5,5,5,4,5,3,0,0,satisfied
+115642,Female,Loyal Customer,38,Business travel,Business,2410,4,4,4,4,2,5,5,5,5,4,5,5,5,3,0,0,satisfied
+95444,Female,Loyal Customer,47,Business travel,Business,2432,5,5,5,5,5,4,5,5,5,5,5,3,5,4,0,1,satisfied
+54310,Male,disloyal Customer,30,Business travel,Eco,899,5,5,5,3,3,5,3,3,1,2,5,2,5,3,12,0,satisfied
+80453,Male,Loyal Customer,54,Business travel,Business,1299,4,4,5,4,5,4,4,4,4,4,4,5,4,3,0,0,satisfied
+8460,Female,Loyal Customer,41,Business travel,Eco,979,4,2,2,2,4,4,4,4,3,2,1,2,1,4,25,4,satisfied
+29490,Female,Loyal Customer,53,Business travel,Business,1861,5,5,5,5,2,3,5,5,5,5,5,4,5,1,0,0,satisfied
+120828,Female,Loyal Customer,53,Business travel,Business,3739,3,3,3,3,5,4,4,4,4,4,4,5,4,4,23,9,satisfied
+42479,Female,Loyal Customer,52,Business travel,Eco Plus,429,2,2,2,2,4,2,5,2,2,2,2,1,2,3,0,2,satisfied
+5701,Female,Loyal Customer,12,Personal Travel,Eco,196,4,5,4,1,1,4,1,1,3,4,5,4,4,1,0,0,satisfied
+118592,Male,Loyal Customer,47,Business travel,Business,2678,2,2,1,2,5,4,5,4,4,4,4,5,4,4,0,0,satisfied
+91899,Male,Loyal Customer,52,Business travel,Business,2446,1,1,1,1,2,3,4,3,3,2,3,4,3,5,0,0,satisfied
+5613,Male,Loyal Customer,39,Business travel,Business,2565,2,1,2,2,5,4,4,4,4,4,4,5,4,3,0,0,satisfied
+96767,Male,Loyal Customer,50,Business travel,Business,849,2,2,2,2,2,5,5,5,5,5,5,4,5,5,30,16,satisfied
+49087,Male,Loyal Customer,42,Business travel,Business,372,3,3,3,3,4,2,5,5,5,5,5,4,5,5,0,0,satisfied
+59579,Female,Loyal Customer,47,Business travel,Business,2435,5,5,5,5,4,4,4,5,3,4,5,4,3,4,161,164,satisfied
+43613,Female,Loyal Customer,49,Business travel,Business,190,5,5,5,5,4,5,1,5,5,5,5,1,5,1,0,27,satisfied
+92662,Male,disloyal Customer,23,Business travel,Business,453,5,0,5,2,2,5,2,2,4,5,4,3,5,2,0,0,satisfied
+82051,Female,disloyal Customer,44,Business travel,Business,1535,5,5,5,2,5,5,5,5,5,5,5,3,5,5,21,34,satisfied
+51630,Female,Loyal Customer,53,Business travel,Business,3226,4,4,4,4,3,1,4,5,5,5,5,3,5,1,0,0,satisfied
+94329,Female,Loyal Customer,47,Business travel,Business,3114,2,2,2,2,5,5,4,5,5,5,5,4,5,3,16,17,satisfied
+30971,Female,Loyal Customer,36,Business travel,Eco,1476,2,5,5,5,2,2,2,2,1,4,5,1,5,2,0,0,satisfied
+59182,Female,Loyal Customer,29,Business travel,Business,1440,3,3,1,3,4,4,4,4,5,3,4,3,5,4,1,0,satisfied
+49777,Male,Loyal Customer,42,Business travel,Business,3469,2,2,2,2,5,5,2,5,5,4,4,4,5,5,0,0,satisfied
+122585,Male,Loyal Customer,44,Business travel,Business,728,1,1,1,1,3,5,5,4,4,4,4,4,4,5,35,15,satisfied
+128214,Female,Loyal Customer,43,Business travel,Business,3277,4,4,4,4,5,5,4,4,4,4,4,3,4,5,0,0,satisfied
+92410,Female,Loyal Customer,59,Business travel,Business,1947,4,4,4,4,5,3,4,4,4,4,4,3,4,3,46,75,satisfied
+19288,Female,Loyal Customer,37,Business travel,Business,2696,0,5,0,3,5,5,4,1,1,1,1,3,1,5,0,0,satisfied
+14964,Male,Loyal Customer,51,Business travel,Business,3196,3,3,3,3,4,4,2,4,4,4,4,2,4,2,0,0,satisfied
+96749,Male,Loyal Customer,40,Business travel,Business,2927,3,3,3,3,3,5,4,4,4,4,4,4,4,5,0,0,satisfied
+94314,Male,Loyal Customer,57,Business travel,Business,323,1,1,1,1,5,4,5,5,5,5,5,5,5,4,2,0,satisfied
+84516,Female,Loyal Customer,51,Business travel,Business,2556,2,2,2,2,3,4,4,3,3,4,3,3,3,5,0,0,satisfied
+21277,Male,Loyal Customer,58,Business travel,Eco,620,4,2,2,2,4,4,4,4,5,3,4,4,4,4,0,0,satisfied
+29537,Male,Loyal Customer,57,Business travel,Business,1533,3,4,3,3,3,5,4,2,2,2,2,3,2,3,0,0,satisfied
+9880,Male,disloyal Customer,27,Business travel,Business,534,0,0,0,2,5,0,4,5,3,4,4,5,4,5,32,19,satisfied
+42949,Female,Loyal Customer,48,Business travel,Business,1895,2,2,2,2,2,1,1,4,4,4,4,3,4,4,6,4,satisfied
+29237,Male,Loyal Customer,31,Business travel,Eco,550,4,5,4,4,4,4,4,4,1,5,2,5,1,4,0,3,satisfied
+20215,Male,Loyal Customer,73,Business travel,Eco,179,4,1,1,1,4,4,4,4,5,1,3,4,4,4,0,0,satisfied
+86703,Male,Loyal Customer,27,Business travel,Business,1747,5,5,2,5,5,5,5,5,4,2,3,5,4,5,10,10,satisfied
+77138,Female,Loyal Customer,68,Business travel,Business,605,3,3,3,3,1,5,5,4,4,5,4,1,4,1,0,0,satisfied
+14229,Female,Loyal Customer,31,Business travel,Eco Plus,692,4,5,5,5,4,4,4,4,5,1,2,4,1,4,111,103,satisfied
+98511,Male,Loyal Customer,42,Business travel,Business,3669,4,4,4,4,4,5,4,4,4,4,4,4,4,3,0,0,satisfied
+82680,Female,Loyal Customer,46,Business travel,Business,3948,3,3,3,3,5,5,5,5,5,5,5,5,5,5,9,0,satisfied
+31866,Male,Loyal Customer,43,Business travel,Eco,2603,3,1,1,1,3,3,3,3,3,4,5,1,4,3,6,0,satisfied
+118151,Male,Loyal Customer,31,Business travel,Business,1444,4,4,4,4,5,5,5,5,2,4,5,5,5,5,194,231,satisfied
+67060,Male,disloyal Customer,10,Business travel,Business,985,4,4,4,4,4,4,4,4,3,4,5,3,5,4,0,0,satisfied
+19273,Male,Loyal Customer,26,Business travel,Business,430,5,5,5,5,4,5,4,4,2,2,3,2,5,4,0,0,satisfied
+16757,Male,disloyal Customer,25,Business travel,Eco,569,4,5,4,1,3,4,5,3,4,2,3,3,5,3,62,68,satisfied
+125091,Female,Loyal Customer,46,Business travel,Business,1782,2,2,2,2,2,5,4,4,4,5,4,5,4,4,0,0,satisfied
+36972,Male,Loyal Customer,29,Business travel,Business,2076,3,2,3,3,4,4,4,3,4,5,5,4,5,4,131,119,satisfied
+70023,Male,Loyal Customer,53,Business travel,Business,3935,1,1,1,1,3,4,5,5,5,5,5,4,5,5,0,0,satisfied
+77115,Male,Loyal Customer,21,Business travel,Business,1481,2,2,2,2,3,5,3,3,2,3,2,4,2,3,0,0,satisfied
+110049,Female,Loyal Customer,55,Business travel,Business,3636,2,2,2,2,3,3,5,5,5,5,5,1,5,4,0,0,satisfied
+75007,Female,Loyal Customer,60,Business travel,Business,236,3,3,3,3,2,4,4,5,5,5,5,4,5,5,0,0,satisfied
+7186,Male,Loyal Customer,42,Business travel,Business,3797,0,4,1,4,5,4,5,5,5,5,5,3,5,4,0,0,satisfied
+101633,Female,disloyal Customer,23,Business travel,Eco,1371,5,5,5,3,3,5,3,3,5,5,5,3,5,3,0,0,satisfied
+78901,Female,Loyal Customer,45,Personal Travel,Eco,2026,4,4,4,5,5,5,4,2,2,4,2,3,2,4,0,0,satisfied
+51182,Female,Loyal Customer,60,Business travel,Eco Plus,326,5,5,5,5,4,1,1,5,5,5,5,1,5,1,0,0,satisfied
+37225,Male,Loyal Customer,49,Business travel,Business,1938,2,2,2,2,3,4,5,4,4,4,4,5,4,4,22,21,satisfied
+9678,Male,Loyal Customer,44,Business travel,Business,1854,0,4,0,1,3,5,5,2,2,2,2,4,2,3,0,0,satisfied
+122355,Female,Loyal Customer,49,Business travel,Business,529,3,3,3,3,5,4,5,4,4,4,4,5,4,4,0,0,satisfied
+104284,Female,Loyal Customer,60,Business travel,Business,440,1,1,5,1,4,5,5,4,4,4,4,4,4,5,1,0,satisfied
+38048,Male,Loyal Customer,27,Business travel,Business,3538,2,2,2,2,4,4,4,4,3,5,2,3,1,4,21,107,satisfied
+76148,Male,Loyal Customer,42,Business travel,Business,546,2,2,2,2,5,4,4,4,4,4,4,4,4,3,0,0,satisfied
+56874,Male,Loyal Customer,53,Business travel,Business,2565,2,2,2,2,4,4,4,3,5,4,5,4,3,4,0,0,satisfied
+80074,Female,Loyal Customer,26,Business travel,Business,3186,2,2,2,2,5,5,5,5,3,4,5,5,4,5,299,285,satisfied
+44869,Female,Loyal Customer,34,Business travel,Business,315,5,5,5,5,2,5,1,5,5,5,5,1,5,5,39,26,satisfied
+35852,Female,Loyal Customer,25,Business travel,Eco,665,5,1,1,1,5,5,5,5,4,1,2,2,4,5,0,0,satisfied
+45503,Female,Loyal Customer,22,Business travel,Eco Plus,749,0,3,0,1,4,0,4,4,2,4,4,4,4,4,0,0,satisfied
+90145,Male,Loyal Customer,38,Business travel,Eco,583,5,1,1,1,5,5,5,2,2,1,4,5,3,5,300,290,satisfied
+104144,Male,Loyal Customer,59,Business travel,Business,2000,4,4,4,4,5,4,5,5,5,5,5,3,5,4,0,0,satisfied
+37288,Male,Loyal Customer,40,Business travel,Business,1028,2,5,2,2,1,5,4,4,4,4,4,5,4,2,123,117,satisfied
+78608,Male,Loyal Customer,43,Business travel,Business,1426,3,3,3,3,5,5,4,4,4,4,4,3,4,3,0,0,satisfied
+60442,Female,Loyal Customer,45,Business travel,Business,985,3,3,3,3,5,5,5,5,5,5,5,5,5,5,0,0,satisfied
+85923,Female,disloyal Customer,26,Business travel,Business,761,5,5,5,2,4,5,4,4,4,5,5,3,5,4,50,53,satisfied
+2652,Female,Loyal Customer,52,Business travel,Business,2817,4,4,4,4,3,4,5,4,4,4,4,5,4,3,28,27,satisfied
+66951,Male,Loyal Customer,44,Business travel,Business,3426,2,2,2,2,5,5,5,3,3,3,3,5,3,5,0,0,satisfied
+14252,Male,Loyal Customer,52,Business travel,Business,1897,4,4,4,4,3,5,4,4,4,4,4,4,4,3,8,10,satisfied
+5020,Male,disloyal Customer,38,Business travel,Business,235,4,4,4,2,4,4,5,4,3,2,5,4,5,4,0,0,satisfied
+102640,Female,Loyal Customer,48,Business travel,Business,1703,1,1,1,1,3,4,4,5,5,5,5,4,5,5,37,25,satisfied
+15707,Male,Loyal Customer,28,Business travel,Business,3066,5,5,5,5,2,2,2,2,5,3,4,4,3,2,29,0,satisfied
+75932,Male,Loyal Customer,48,Business travel,Business,1894,3,5,3,3,5,5,5,5,5,5,5,5,5,5,307,299,satisfied
+11731,Female,disloyal Customer,23,Business travel,Business,429,4,0,4,1,4,4,4,4,5,3,5,3,4,4,0,0,satisfied
+98283,Female,disloyal Customer,62,Business travel,Eco,736,5,5,5,2,5,5,1,5,3,4,5,5,3,5,8,0,satisfied
+32565,Male,Loyal Customer,37,Business travel,Eco,201,4,4,4,4,4,4,4,4,1,1,3,2,1,4,0,1,satisfied
+60109,Male,disloyal Customer,23,Business travel,Eco,1005,5,5,5,3,5,5,1,5,5,2,5,3,5,5,1,0,satisfied
+107803,Male,Loyal Customer,39,Business travel,Business,2633,4,4,4,4,5,5,5,4,4,4,4,5,4,5,4,8,satisfied
+720,Female,Loyal Customer,51,Business travel,Business,309,1,1,1,1,2,5,4,5,5,5,5,4,5,4,0,0,satisfied
+88924,Male,disloyal Customer,29,Business travel,Business,1312,4,4,4,3,1,4,1,1,5,3,4,4,5,1,11,4,satisfied
+76841,Female,Loyal Customer,45,Business travel,Business,989,3,3,3,3,3,4,5,4,4,4,4,3,4,3,4,0,satisfied
+96234,Female,Loyal Customer,55,Business travel,Eco,146,5,3,5,3,1,1,3,4,4,5,4,1,4,5,45,41,satisfied
+48495,Female,Loyal Customer,39,Business travel,Eco,846,5,2,2,2,5,5,5,5,1,4,2,5,4,5,39,30,satisfied
+99925,Female,Loyal Customer,39,Business travel,Business,2465,3,3,3,3,2,5,4,4,4,4,4,5,4,4,0,0,satisfied
+51766,Female,Loyal Customer,36,Personal Travel,Eco,261,5,5,5,3,3,5,3,3,3,4,3,1,2,3,0,0,satisfied
+125228,Female,Loyal Customer,56,Business travel,Business,2040,4,4,4,4,5,5,4,4,4,4,4,4,4,4,2,4,satisfied
+125006,Female,Loyal Customer,39,Business travel,Business,3937,1,1,1,1,5,2,5,4,4,4,3,5,4,2,68,105,satisfied
+121957,Female,Loyal Customer,25,Business travel,Business,430,1,1,1,1,3,3,3,3,3,5,4,5,5,3,9,5,satisfied
+117024,Male,Loyal Customer,53,Business travel,Business,325,2,2,2,2,4,4,5,4,4,4,4,5,4,3,27,24,satisfied
+98036,Male,Loyal Customer,43,Business travel,Business,1797,4,4,4,4,4,4,4,4,4,4,4,5,4,5,86,73,satisfied
+70926,Male,Loyal Customer,58,Business travel,Business,2279,2,2,2,2,3,5,4,4,4,4,4,3,4,4,36,16,satisfied
+43354,Male,Loyal Customer,54,Business travel,Eco,387,4,2,2,2,4,4,4,4,4,5,2,5,1,4,0,0,satisfied
+6079,Male,Loyal Customer,48,Business travel,Business,2536,3,3,3,3,4,4,4,5,5,5,5,5,5,4,0,0,satisfied
+64583,Female,Loyal Customer,41,Business travel,Business,2574,5,5,5,5,5,5,4,4,4,4,4,5,4,5,0,0,satisfied
+15411,Male,Loyal Customer,42,Business travel,Business,3816,2,2,2,2,2,4,4,5,5,5,5,2,5,3,0,0,satisfied
+25296,Female,Loyal Customer,72,Business travel,Business,3604,5,5,5,5,4,4,5,4,4,4,4,3,4,3,6,36,satisfied
+47614,Male,Loyal Customer,45,Business travel,Business,1242,3,3,3,3,5,5,5,3,3,2,5,5,4,5,126,134,satisfied
+58796,Male,Loyal Customer,53,Business travel,Business,2455,5,5,3,5,4,4,4,4,3,4,3,4,5,4,170,175,satisfied
+44103,Male,Loyal Customer,51,Business travel,Business,408,5,5,5,5,4,2,1,5,5,5,5,2,5,1,0,0,satisfied
+38454,Male,Loyal Customer,39,Business travel,Business,1781,5,5,5,5,3,1,4,3,3,3,3,4,3,2,0,0,satisfied
+127184,Male,disloyal Customer,22,Business travel,Business,651,4,2,4,3,4,4,4,4,4,2,4,5,4,4,0,0,satisfied
+114872,Male,Loyal Customer,43,Business travel,Business,1763,5,5,5,5,5,5,5,3,2,5,5,5,5,5,226,255,satisfied
+66210,Female,Loyal Customer,24,Business travel,Business,550,4,4,4,4,4,4,4,4,4,4,4,4,5,4,3,0,satisfied
+35186,Female,Loyal Customer,28,Business travel,Eco,1032,5,5,5,5,5,5,5,5,1,5,2,4,4,5,0,11,satisfied
+25374,Male,Loyal Customer,42,Business travel,Eco,591,5,5,5,5,5,5,5,5,3,1,3,5,2,5,0,0,satisfied
+127778,Female,Loyal Customer,42,Business travel,Business,2658,2,2,2,2,4,5,5,4,4,4,4,3,4,3,0,0,satisfied
+5339,Female,Loyal Customer,50,Business travel,Business,2559,5,5,5,5,5,5,4,3,3,4,3,5,3,4,2,7,satisfied
+25574,Male,Loyal Customer,22,Business travel,Eco,696,5,2,2,2,5,5,4,5,2,1,1,4,3,5,26,22,satisfied
+72454,Male,Loyal Customer,41,Business travel,Business,1966,5,5,5,5,2,4,4,2,2,2,2,3,2,4,0,0,satisfied
+97880,Female,Loyal Customer,41,Business travel,Business,2010,2,2,2,2,4,4,5,4,4,4,4,3,4,4,41,29,satisfied
+41897,Male,Loyal Customer,46,Business travel,Business,129,0,5,0,3,2,5,3,2,2,2,2,2,2,4,0,3,satisfied
+60996,Male,Loyal Customer,55,Business travel,Business,1884,5,5,4,5,3,5,4,5,5,5,5,3,5,5,0,0,satisfied
+117991,Male,Loyal Customer,48,Business travel,Business,3234,1,1,1,1,5,5,4,4,4,4,4,3,4,5,15,7,satisfied
+35008,Female,Loyal Customer,23,Business travel,Eco Plus,1182,5,2,2,2,5,5,5,5,5,1,4,3,1,5,0,0,satisfied
+22547,Female,disloyal Customer,39,Business travel,Business,300,4,4,4,3,1,4,1,1,3,3,4,4,5,1,0,8,satisfied
+82095,Male,Loyal Customer,51,Business travel,Business,1786,3,3,3,3,1,4,5,4,4,4,4,1,4,3,0,0,satisfied
+22892,Male,Loyal Customer,49,Business travel,Eco Plus,170,5,2,5,2,5,5,5,5,2,1,3,3,3,5,38,43,satisfied
+129192,Female,Loyal Customer,45,Business travel,Business,2419,5,5,5,5,2,3,5,4,4,4,4,4,4,3,13,3,satisfied
+40737,Male,Loyal Customer,29,Business travel,Business,501,3,3,3,3,5,5,5,5,3,5,5,5,5,5,0,5,satisfied
+51702,Male,Loyal Customer,56,Business travel,Eco,370,5,2,4,2,5,5,5,5,1,5,4,5,5,5,0,0,satisfied
+129524,Male,Loyal Customer,55,Business travel,Business,2342,4,3,4,4,5,5,4,4,4,4,4,4,4,5,51,52,satisfied
